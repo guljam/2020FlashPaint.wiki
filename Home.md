@@ -59,3 +59,12 @@
 배경 끄기/켜기|`D` 또는 `J`
 
 # 펜 옵션
+![penoptions](https://user-images.githubusercontent.com/15816034/172024471-edd39c77-8c83-4d55-a3fd-661d20df9619.png)
+
+펜 모양과 크기, 손 떨림 보정 강도, 투명도를 조절할 수 있습니다.
+
+- sharp line : 선의 느낌이 날카로워 집니다.
+
+- sub layer : 캔버스 투명한 영역에 그림을 그립니다. 선화를 그리고 초반에 기본색을 칠할 때 유용합니다.
+
+- air brush : 선의 윤곽이 흐려집니다.
