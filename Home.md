@@ -13,7 +13,5 @@
 괄호안의 알파벳은 (오른손잡이 단축키, 왼손잡이 단축키) 입니다.
 아래 동영상은 툴 박스의 사용법을 보여줍니다.
 <video width="100%" height="100%" controls="controls">
-  <source src="/동영상 파일이 위치한 경로/동영상_이름.확장자명(mp4/webm/ogg)" type="video/mp4">
+  <source src="https://user-images.githubusercontent.com/15816034/172022227-00730e52-f365-41d7-b702-16f6991327bf.mp4" type="video/mp4">
 </video>
-
-https://user-images.githubusercontent.com/15816034/172022227-00730e52-f365-41d7-b702-16f6991327bf.mp4
