@@ -90,7 +90,7 @@
 - 색 뽑기 툴로 사용한 색은 저장하지 않습니다.
 
 # 상단 메뉴
-## 그리기 모드 메뉴
+## 그리기 모드
 >![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
 >![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png) 리플레이 모드, 그리기 모드로 변경하는 버튼입니다.
 
@@ -123,7 +123,7 @@
 >![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
 >- 언어별로 메뉴얼을 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
 
-## 리플레이 모드 메뉴
+## 리플레이 모드
 
 >![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) 현재 그려지고 있는 이미지를 캡쳐 하는 버튼 입니다.
 
@@ -149,16 +149,14 @@
 >![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) 리플레이 재생 속도를 조절 할 수 있는 막대 입니다.
 >- 재생시간이 짧은 경우에는 활성화되지 않습니다.
 
-
-
-
-
 ## 캡쳐 모드
-이미지 일부만 저장하고 싶거나, 리플레이 모드에서 그려지고 있는 이미지를 저장하고 싶을때 이 버튼을 누르세요
-저장하고 싶은 영역을 드래그 하면 파일명_날짜_시간.png 형식으로 저장 됩니다.
+>![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) 캡쳐모드를 종료하는 나가기 버튼입니다.
 
-## 저장
-켜고 처음 저장할 때만 경로와 이름을 묻고, 그 다음에는 자동으로 저장하게 됩니다.
-새로운 경로와 이름으로 저장하고 싶다면, 저장 버튼을 오른쪽 클릭하거나 단축키 `Ctrl+Shift+s`를 누르세요.
+>![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) 전체 이미지를 저장하는 버튼입니다.
+>- 캡쳐 모드에서 이미지에 클릭+드래그로 영역을 지정하여 저장할 수도 있습니다.
 
-*.png 파일과 *.2020 파일, 2개를 저장합니다. 2020 확장자의 파일은 이미지 파일과 리플레이 데이터를 담고 있습니다. 만일 이어서 그릴경우 2020확장자 파일을 불러오는것을 권장합니다.
+>![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) 이미지를 회전하는 버튼입니다.
+
+>![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) 이미지를 좌/우 반전하는 버튼입니다.
+
+>![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
