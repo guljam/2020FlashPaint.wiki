@@ -60,20 +60,27 @@
 배경 끄기/켜기|`D` 또는 `J`
 
 # 펜 옵션
-![penoptions](https://user-images.githubusercontent.com/15816034/172024471-edd39c77-8c83-4d55-a3fd-661d20df9619.png)
 
-펜 모양과 크기, 손 떨림 보정 강도, 투명도를 조절할 수 있습니다.
+![penoption1](https://user-images.githubusercontent.com/15816034/172030469-9247dc93-544c-40dd-969b-83e155b53aae.png)
+펜 모양과 크기, 손 떨림 보정 강도를 조절합니다.
 
-- sharp line : 선의 느낌이 날카로워 집니다.
+![penoption3](https://user-images.githubusercontent.com/15816034/172030482-c152ee3f-711a-4529-a93b-fd19ba2289a4.png)
+선의 느낌이 날카로워 집니다.
 
-- sub layer : 캔버스 투명한 영역에 그림을 그립니다. 선화를 그리고 초반에 기본색을 칠할 때 유용합니다.
+![penoption4](https://user-images.githubusercontent.com/15816034/172030486-0e6b2f5f-f2f8-4138-8566-b1ae9fbf72e4.png)
+선의 윤곽이 흐려집니다.
 
-- air brush : 선의 윤곽이 흐려집니다.
+![penoption5](https://user-images.githubusercontent.com/15816034/172030490-55b2b640-4f5a-4b90-ad38-35f49cb818b4.png)
+캔버스 투명한 영역에 그림을 그립니다. 선화를 그리고 초반에 기본색을 칠할 때 유용합니다.
+
+![penoption6](https://user-images.githubusercontent.com/15816034/172030495-e72093bd-d5bb-48de-b1d7-fdb53da5cb8b.png)
+펜 투명도를 조절 합니다
 
 # 색 선택기
 ![colorpicker2](https://user-images.githubusercontent.com/15816034/172024609-e15559a6-bf6a-4f0a-a614-3953a9871a33.png)
 
-Pen아이콘 아랫쪽에 있는 박스를 클릭하면 변경되기 전의 색으로 돌아갑니다.
+Pen아이콘 아랫쪽에 있는 박스를 클
+릭하면 변경되기 전의 색으로 돌아갑니다.
 
 컬러 히스토리 기능은 색 뽑기 툴로 사용한 색은 저장하지 않습니다.
 
