@@ -77,10 +77,16 @@
 펜 투명도를 조절 합니다
 
 # 색 선택기
-![colorpicker2](https://user-images.githubusercontent.com/15816034/172024609-e15559a6-bf6a-4f0a-a614-3953a9871a33.png)
+![color1](https://user-images.githubusercontent.com/15816034/172030609-b433637b-c24d-47db-ad8b-9d79de3906fd.png)
 
-Pen아이콘 아랫쪽에 있는 박스를 클
-릭하면 변경되기 전의 색으로 돌아갑니다.
+- Paper 아이콘을 클릭한후 색을 선택하면 배경색이 바뀝니다.
+- Pen 아이콘을 클릭한후 색을 선택하면 펜 색깔이 바뀝니다.
+- Pen 아이콘 아랫쪽에 있는 작은 박스를 클릭하면 변경되기 전의 색이 선택됩니다.
+
+![color2](https://user-images.githubusercontent.com/15816034/172030561-f8d288ce-3e17-4fd4-a116-cd37ab3f44cb.png)
+
+
+
 
 컬러 히스토리 기능은 색 뽑기 툴로 사용한 색은 저장하지 않습니다.
 
