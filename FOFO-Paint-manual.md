@@ -1,190 +1,191 @@
-# 필수세팅
-와콤 드라이버 설정 창을 열고 맵핑 탭의 **Windows 잉크 사용 체크를 해제**해 주세요, 사용 시 선이 이상하게 그어집니다.
+# Wacom driver settings
+Uncheck “Use Windows ink" function on Wacom driver's mapping tap.
+If you using non-wacom tablet. I'm not sure it is working correctly.
 
-타블렛 펜 버튼에 마우스 오른쪽 키를 설정하면 툴 선택을 보다 쉽게 할 수 있습니다
+Setting the "right mouse key" on the tablet pen button makes tool selection easier
 
-# 툴 선택 방법
+# Tool selection
 ![tools](https://user-images.githubusercontent.com/15816034/172022808-35f93d5a-dc44-4533-8a57-fc6b010e4712.png)
 
-캔버스에 커서를 두고 마우스 오른쪽 클릭을 누르면 툴 메뉴가 나타납니다.
+Place your cursor on the canvas and right-click to display the Tools menu.
 
-선택하고 싶은 툴 아이콘에 커서를 이동한 후 마우스 오른쪽 버튼을 떼면 선택됩니다.
+Move the cursor to the tool icon you want to select and release the right mouse button to select it.
 
-캔버스 이동은 오른쪽 클릭 후, 두 번째, 세 번째 줄의 툴 아이콘을 아무거나 클릭 후에 마우스를 움직이면 됩니다. (마우스 왼쪽+오른쪽 클릭 상태가 됨)
+To move the canvas, click any tool icon on the second and third lines, and then move the mouse. (Left+Right Clicked)
 
-줌 툴, 회전 툴, 이미지 이동 툴은 캔버스 이동이 되지 않으며 툴 고유 기능을 사용합니다. (클릭한 후 드래그)
+The zoom tool, rotation tool, and image movement tool do not move the canvas and use tool-specific functions. (Click and drag)
 
-괄호 안의 알파벳은 (오른손잡이 단축키, 왼손잡이 단축키) 입니다
+The alphabet in parentheses is (right-handed shortcut, left-handed shortcut)
 
-# 단축키
+# shortcuts
 
 ![shortcut](https://user-images.githubusercontent.com/15816034/172022894-7fbaa7c6-2976-4963-ba23-006ea3857118.png)
 
-녹색 영역은 오른손잡이, 파란색 영역은 왼손잡이용 입니다. 기본적으로 키를 누르면 있으면 기능이 활성화되고, 떼면 꺼집니다.
+The green area is right-handed, and the blue area is left-handed. By default, press the key to enable the feature and turn it off when you release it.
 
-## 기본 단축키
-기능 | 단축키 | 기능 | 단축키
+## Default shortcuts
+Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-그리기 모드 | `1` 또는 `7`| 리플레이 모드 | `2` 또는 `8`
-캡쳐 모드 | `Alt+S`
-파일 저장 | `Ctrl+S` | 다른이름으로 저장 | `Ctrl+Shift+S`
-파일 불러오기 | `Ctrl+O` | 클립보드에서 이미지 불러오기 | `Ctrl+V`
-참고 레이어로 파일 불러오기 | `Ctrl+Shift+O` | 참고 레이어에 클립보드 이미지 복사 | `Ctrl+Shift+V`
+Draw mode | `1` or `7`| Replay mode | `2` or `8`
+Capture mode | `Alt+S`
+Save file | `Ctrl+S` | Save file as | `Ctrl+Shift+S`
+Load file | `Ctrl+O` | Load file from clipboard | `Ctrl+V`
+Paste image to refernce layer | `Ctrl+Shift+O` | Paste clipboard image to reference layer | `Ctrl+Shift+V`
 
-## 그리기 모드 단축키
-기능 | 단축키 | 기능 | 단축키
+## Draw mode 
+Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-지우개 툴 | `D` 또는 `J` | 라소 툴 | `R` 또는 `Y`
-직선 툴 | `Shift`         | 색 뽑기 툴|`C` 또는 `M`
-참고 레이어 메뉴 보이기/숨기기 | `T` | 채우기 펜 | `Q` 또는 `O` 
-펜 크기 조절 | `F` `V` 또는 `H` `N` | 지우개 크기 조절 |`D` + `F` `V` 또는 `J`+`H` `N`
-펜 투명도 조절 | `G` `B` | 지우개 투명도 조절|`D`+`G` `B` 또는 `J`+`G` `B`
-캔버스 확대/축소 | `W` 또는 `I` | 캔버스 이동 | `Space`
-캔버스 좌우 반전 | `A` 또는 `L` | 캔버스 회전 | `S` 또는 `K`
-캔버스 이미지 이동 | `E` 또는 `Y`
-작업취소 | `Z` 또는 `.` | 되돌리기 | `X` 또는 `,`
+Erase | `D` or `J` | Lasso | `R` or `Y`
+Line | `Shift`         | Eye-droper |`C` or `M`
+Reference layer window | `T` | Fill pen | `Q` or `O` 
+Adjust pen size | `F` `V` or `H` `N` | Adjust erase size |`D` + `F` `V` or `J`+`H` `N`
+Adjust pen opacity | `G` `B` | Adjust erase opacity |`D`+`G` `B` or `J`+`G` `B`
+Zoom in/out canvas | `W` or `I` | Move canvas | `Space`
+Flip canvas horizontal| `A` or `L` | Rotate canvas | `S` or `K`
+Move canvas image | `E` or `Y`
+undo | `Z` or `.` | redo | `X` or `,`
 
-## 리플레이 모드 단축키
-기능 | 단축키 | 기능 | 단축키
+## Replay mode shortcuts
+Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-리플레이 재생 시작/정지 | `Enter` 또는 `Space`|재생속도 조절 | `↑` `↓` 또는 `F` `V` 또는 `H` `N`
-스트로크 단위로 프레임 탐색 | `←` `→` 또는 `Z` `X` 또는 `.` `,`| 1프레임 단위로 탐색 | `Shift`를 누른채로 왼쪽의 항목 키를 누름
-현재 이미지 부터 다시 그리기|`F4` 또는 `Ctrl+C`또는 또는 `Ctrl+M`|
-슈퍼 되돌리기|`F5` 또는 `Ctrl+Z` 또는 `Ctrl+.`| 앞 부분 데이터 지우기 |`F6` 또는 `Ctrl+X` 또는 `Ctrl+,`
+Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑` or `F` `V` or `H` `N`
+frame search in stroke units | `←` `→` or `Z` `X` or `.` `,`| Navigation by frame | Press `Shift` while pressing the item key on the left
+Re-record from current image|`F4` or `Ctrl+C` or `Ctrl+M`|
+Super-undo|`F5` or `Ctrl+Z` or `Ctrl+`.`| Delete front replay data | `F6` or `Ctrl+X` or `Ctrl+,`
 
-## 캡쳐 모드 단축키
-기능 | 단축키 | 기능 | 단축키
+## Capture mode shortcuts
+Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-나가기|`ESC`|전체 이미지 저장|`Alt+S`
-이미지 회전|`S` 또는 `K`|이미지 좌우 반전|`A` 또는 `L`
-배경 끄기/켜기|`D` 또는 `J`
+Exit capture mode|`ESC`|Save full image|`Alt+S`
+Rotate image|`S` or `K`|Flip image horizontal|`A` or `L`
+Background color ON/OFF|`D` or `J`
 
-# 펜 옵션
+# Pen options
 
 ![penoption1](https://user-images.githubusercontent.com/15816034/172030469-9247dc93-544c-40dd-969b-83e155b53aae.png)
-펜 모양과 크기, 손 떨림 보정 강도를 조절합니다.
+Adjust pen shape, size, and pen smoothing
 
 ![penoption3](https://user-images.githubusercontent.com/15816034/172030482-c152ee3f-711a-4529-a93b-fd19ba2289a4.png)
-선의 느낌이 날카로워 집니다.
+It feels like a pixel line.
 
 ![penoption4](https://user-images.githubusercontent.com/15816034/172030486-0e6b2f5f-f2f8-4138-8566-b1ae9fbf72e4.png)
-선의 윤곽이 흐려집니다.
+Pen like air brush
 
 ![penoption5](https://user-images.githubusercontent.com/15816034/172030490-55b2b640-4f5a-4b90-ad38-35f49cb818b4.png)
-캔버스 투명한 영역에 그림을 그립니다. 선화를 그리고 초반에 기본색을 칠할 때 유용합니다.
+Draw in a transparent area of the canvas. It's useful when you're drawing a line and you're painting a basic color in the beginning.
 
 ![penoption6](https://user-images.githubusercontent.com/15816034/172030495-e72093bd-d5bb-48de-b1d7-fdb53da5cb8b.png)
-펜 투명도를 조절 합니다
+Adjust pen opacity
 
-# 색 선택기
+# Color picker
 ![color1](https://user-images.githubusercontent.com/15816034/172030609-b433637b-c24d-47db-ad8b-9d79de3906fd.png)
 
-- Paper 아이콘을 클릭한후 색을 선택하면 배경색이 바뀝니다.
-- Pen 아이콘을 클릭한후 색을 선택하면 펜 색깔이 바뀝니다.
-- Pen 아이콘 아랫쪽에 있는 작은 박스를 클릭하면 변경되기 전의 색이 선택됩니다.
+- Click the Paper icon and select a color to change the background color.
+- Click the Pen icon and select a color to change the pen color.
+- Click the small box at the bottom of the Pen icon to select the color before it changes.
 
 ![color2](https://user-images.githubusercontent.com/15816034/172030561-f8d288ce-3e17-4fd4-a116-cd37ab3f44cb.png)
 
-- 컬러 히스토리는 사용한 색을 10개까지 저장합니다.
-- 색을 선택한후 컬러 히스토리에 커서를 이동한 후 오른쪽 클릭을 하면 색을 수동으로 등록할 수 있습니다.
-- 색 뽑기 툴로 사용한 색은 저장하지 않습니다.
+- Color History stores up to 10 used colors.
+- After selecting a color, you can register the color manually by right-click.
+- The color used by eye-dropper tool is not saved.
 
-# 상단 메뉴
-## 그리기 모드
+# Top menu
+## Draw mode
 >![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
->![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png) 리플레이 모드, 그리기 모드로 변경하는 버튼입니다.
+>![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png) This button changes to replay mode and drawing mode.
 
->![top2](https://user-images.githubusercontent.com/15816034/172030683-7ccb08e5-1db5-49c4-9631-c1c4d21fff26.png) 캡쳐모드로 변경하는 버튼입니다.
+>![top2](https://user-images.githubusercontent.com/15816034/172030683-7ccb08e5-1db5-49c4-9631-c1c4d21fff26.png) Button to change to capture mode.
 
->![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) 저장 버튼입니다.처음 저장할 때만 경로와 이름을 묻고, 그 다음에는 자동으로 저장하게 됩니다.
->- 새로운 경로와 이름으로 저장하고 싶다면, 저장 버튼을 오른쪽 클릭하거나 단축키 `Ctrl+Shift+S`를 누르세요.
->- *.png 파일과 *.2020 파일, 2개를 저장합니다. 2020 확장자의 파일은 이미지와 리플레이 데이터를 담고 있습니다. 이어서 그릴경우 *.2020 파일을 불러오는것을 권장합니다.
+>![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) This is the Save button.The path and name are asked only for the first save, and then automatically save.
+>- Right-click the Save button or press the shortcut 'Ctrl+Shift+S' if you want to save it with a new path and name.
+>- It makes *.png files and *.2020 files. The *.2020 file contains images and replay data. If you continue to draw we recommend that you load the *.2020 file
 
->![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) 불러오기 버튼입니다. *.2020 파일과, *.png, *.gif, *.jpg파일을 불러올 수 있습니다.
->- 파일을 드래그 & 드롭으로 창에 끌어놓아 불러올 수도 있습니다.
->- 프로그램에서 지원하는 최대 해상도는 2000x2000이며, 이미지가 이 해상도를 넘을 시 강제로 리사이즈 됩니다.
->- 이 버튼을 오른쪽 클릭하거나, 단축키 `Ctrl+Shift+O`를 누르면 참고 레이어에 이미지를 불러올 수 있습니다.
+>![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) This is the Load button. You can load *.2020 files and *.png, *.gif, *.jpg files.
+>- You can also drag and drop files to load image.
+>- The maximum resolution supported by the program is 2000x2000. If the image exceeds this resolution, it will be forcibly resized.
+>- Right-click this button or press the shortcut 'Ctrl+Shift+O' to load the image into the reference layer.
 
-> ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) 클립보드에 복사된 이미지가 있으면 이 버튼이 활성화 됩니다.
->- 이 버튼을 두 번 누르거나 단축키 `Ctrl+V`를 두 번 누르면 이미지를 불러옵니다.
+> ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) If there is a copied image on the clipboard, this button is activated.
+>- Press this button twice or press the shortcut 'Ctrl+V' twice to load the image.
 
->![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) 새 파일을 만드는 버튼입니다. 단축키 `ESC` 또는 `Delete`를 두 번 눌러도 됩니다.
->- 새 파일이 만들어지면 기존 이미지와 리플레이 데이터가 완전히 사라지게 되니 사용하기 전에 데이터를 저장하세요.
+>![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) The button to create a new file. You can press the shortcut 'ESC' or 'Delete' twice.
+>- When a new file is created, the existing image and replay data will delet completely, so save the data before using it.
 
->![top7](https://user-images.githubusercontent.com/15816034/172030688-4ea49673-d713-43e0-a183-c44a3e64f53e.png) 격자 표시 버튼입니다. 누를때 마다 격자 간격이 변하거나 꺼집니다.
+>![top7](https://user-images.githubusercontent.com/15816034/172030688-4ea49673-d713-43e0-a183-c44a3e64f53e.png) Grid display button. Each press changes or turns off the grid spacing.
 
->![top8](https://user-images.githubusercontent.com/15816034/172030689-a9b4d7f1-94f3-4d62-9201-f90a6be0b898.png) 툴 메뉴 위치를 좌/우로 변경하는 버튼입니다.
+>![top8](https://user-images.githubusercontent.com/15816034/172030689-a9b4d7f1-94f3-4d62-9201-f90a6be0b898.png) Button to change the tool menu position to left and right.
 
->![top9](https://user-images.githubusercontent.com/15816034/172030690-fd0b5d3f-943a-4b56-a8af-77a4c6fa2ea4.png) 툴 메뉴를 감추는 버튼입니다.
->- 커서를 창의 가장자리에 가져가면 툴 메뉴가 보여집니다.
+>![top9](https://user-images.githubusercontent.com/15816034/172030690-fd0b5d3f-943a-4b56-a8af-77a4c6fa2ea4.png) This button that hides the tool menu.
+>- Move the cursor to the edge of the window to see the Tools menu.
 
->![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) 인터페이스의 색깔을 바꾸는 버튼입니다.
+>![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) This button that changes the color of the interface.
 
->![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
->- 언어별로 메뉴얼을 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
->- Shift키를 누른 상태에서 창을 닫아도 앱이 초기화 됩니다.
+>![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) This Button that shows program information.
+>- You can view the manual by language and there is a button to initialize the app.
+>- The app is initialized even if you press `Shift` and close the window.
 
-## 리플레이 모드
+## Replay mode
 
->![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) 현재 그려지고 있는 이미지를 캡쳐 하는 버튼 입니다.
+>![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) This button captures the image currently being drawn.
 
->![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) 다시 녹화 하는 버튼입니다.
->- 새 파일을 만드는 것과 같은 기능이지만, 이 버튼을 누른 시점의 이미지 부터 그린다는 것이 다릅니다.
+>![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) This is the re-record button 
+>- It's the same function as creating a new file, but drawing from the image you want
 
->![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) 수퍼-되돌리기 버튼입니다. 특정 지점부터 되돌리기(undo) 한 후에 다시 그리기가 가능합니다.
->- 그리기 모드에서는 되돌리기(undo)기능이 수 회로 제한되어 있지만 수퍼-되돌리기는 처음 시점까지 되돌아 갈 수 있습니다.
->- 프레임 탐색막대에서 원하는 시점으로 이동한 후에 이 버튼을 2번 누르세요. 실행한 후에는 선택한 시점 이후의 데이터가 완전히 삭제됩니다.
+>![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) Super-undo button. You can redraw after you undo it from a particular point.
+>- In drawing mode, the undo function is limited to several times, but super-undo can revert to the first point.
+>- Go to the desired point in the frame navigation bar and press this button twice. After clicking, the data after the selected point in time is completely deleted.
 
->![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) 데이터 앞부분 자르기 버튼입니다.
->- 이 버튼은 특정 시점의 앞부분의 데이터를 지울때 사용합니다. 수퍼-되돌리기 기능과 같이 사용하면 동영상의 앞뒤를 잘라내는 것 처럼 리플레이 데이터를 편집 할 수 있습니다.
->- 실행하면 지워진 데이터는 복원할 수 없으니 주의해서 사용하세요.
-
-
->![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) 캔버스를 확대/축소하는 버튼입니다.
+>![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) This button that erases the front of the replay data.
+>- This button is used to erase data at the beginning of a particular point in time. When used with the Super-undo function, you can edit the replay data as if you were cutting the front and back of a movie.
+>- If executed, the erased data cannot be restored, so use it carefully.
 
 
->![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) 캔버스를 회전하는 버튼입니다. 클릭한 후 드죄우로 드래그 하세요.
+>![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) Zoom in/out canvas
 
->![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) 리플레이를 스트로크 단위로 이동하는 버튼입니다. 이 버튼을 오른쪽 클릭하거나, `Shift`키를 누른채로 클릭하면 1프레임 단위로 탐색할 수 있습니다.
 
->![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) 리플레이 재생 속도를 조절 할 수 있는 막대 입니다.
->- 재생시간이 짧은 경우에는 활성화되지 않습니다.
+>![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) Rotates the canvas. Click and drag 
+
+>![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) this button that draw image by stroke unit. Right-click this button, or press and hold the 'Shift' key to draw by 1 frame.
+
+>![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) A bar that can control the replay speed.
+>- Not active if playback time is short.
 
 ## 캡쳐 모드
->![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) 캡쳐모드를 종료하는 버튼입니다.
+>![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) Exit capture mode.
 
->![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) 전체 이미지를 저장하는 버튼입니다.
->- 캡쳐 모드에서 이미지에 클릭+드래그로 영역을 지정하여 저장할 수도 있습니다.
+>![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) Save the full image.
+>- In capture mode, you can also save images by specifying areas with click+drag.
 
->![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) 이미지를 회전하는 버튼입니다.
+>![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) Rotate image
 
->![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) 이미지를 좌/우 반전하는 버튼입니다.
+>![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) Flip image horizontal.
 
->![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
+>![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) Transparent background ON/OFF.
 
-# 참고 레이어 사용법
-- FOFO페인트는 그림을 그릴 수 있는 본 레이어가 하나있고, 참고 레이어는 본 레이어 아랫쪽에 위치합니다.
-- 말 그대로 참고만 할 수 있는 레이어로 깔끔하게 선을 따거나 할때 쓰이는 레이어입니다.
-- 툴 메뉴에서 참고레이어(Reference layer)를 선택하면 창이 뜹니다.
+# Reference layer
+- The FOFO paint has one main layer for drawing, and the reference layer is located below the main layer.
+- It's literally a layer that you can only refer to and it's used to draw lines neatly.
+- Select Reference layer from the Tools menu to display a window.
 
->![ref1](https://user-images.githubusercontent.com/15816034/172031885-570f0c39-afdd-4893-a806-31cbfbc3d159.png) 현재의 이미지를 참고 레이어로 이동시키는 버튼입니다.
->- Undo버튼을 누르면 사라진 이미지를 복원 할 수 있습니다.
->- 본 레이어에 밑그림을 그리고 이 버튼을 눌러 이미지를 참고 레이어로 보낸다음, 그 그림을 참고하여 깔끔하게 그림을 그릴 수 있습니다.
+>![ref1](https://user-images.githubusercontent.com/15816034/172031885-570f0c39-afdd-4893-a806-31cbfbc3d159.png) Button to transfer current image to the reference layer.
+>- Press the Undo button to restore the original image.
+>- Draw a sketch on this layer, press this button to transfer image to the reference layer, and draw clean by referring to the image of the reference layer.
 
-![ref2](https://user-images.githubusercontent.com/15816034/172031887-b4bcd7ca-7d65-40e1-95d1-ad2cb350d339.png) 참고 레이어에 다른 이미지를 불러오는 버튼입니다.
->- 트레이싱 연습을 하고자 할때 이미지를 이 버튼을 이용하여 이미지를 불러옵니다.
+![ref2](https://user-images.githubusercontent.com/15816034/172031887-b4bcd7ca-7d65-40e1-95d1-ad2cb350d339.png) This is a button that loads another image into reference layer.
+>- When you want to practice tracing, use this button to load the image.
 
->![ref3](https://user-images.githubusercontent.com/15816034/172031888-515b753c-9d8b-4d6a-b03c-16891d27dde9.png) 클립보드에 복사된 이미지를 참고레이어로 복사 하는 버튼입니다
->- 클립보드에 복사된 이미지가 있을경우 이 버튼이 활성화 됩니다.
+>![ref3](https://user-images.githubusercontent.com/15816034/172031888-515b753c-9d8b-4d6a-b03c-16891d27dde9.png) Button to copy images copied to the clipboard to the reference layer
+>- This button is activated if there is a copied image on the clipboard.
 
->![ref5](https://user-images.githubusercontent.com/15816034/172031890-968b6647-e8af-49ad-b6ed-6bb545eeb6ce.png) 메모리 트레이닝 버튼입니다.
->- 이 버튼을 눌러 눈이 감겨지게 되면 그림을 그릴 때마다 참고 레이어가 보이지 않게됩니다. 트레이싱 연습을 할 때 형태를 기억하는 연습을 할 수 있습니다.
+>![ref5](https://user-images.githubusercontent.com/15816034/172031890-968b6647-e8af-49ad-b6ed-6bb545eeb6ce.png) Memory training button.
+>- If you press this button to close eye, the reference layer becomes invisible each time you draw. When you practice image trace, you can practice remembering the shape.
 
->![ref6](https://user-images.githubusercontent.com/15816034/172031891-f2ff7470-a28e-4fea-8617-954a71a2e7af.png) 참고레이어의 이미지를 지우는 버튼입니다.
+>![ref6](https://user-images.githubusercontent.com/15816034/172031891-f2ff7470-a28e-4fea-8617-954a71a2e7af.png) Delete image of reference layer
 
->![ref7](https://user-images.githubusercontent.com/15816034/172032165-11d5e768-687e-4b4f-8e86-136e0c9e3c9a.png) 참고레이어의 투명도를 조절하는 막대입니다.
->- 참고 레이어에 새로운 이미지가 복사되면 투명도가 50%로 재조정 됩니다.
+>![ref7](https://user-images.githubusercontent.com/15816034/172032165-11d5e768-687e-4b4f-8e86-136e0c9e3c9a.png)A bar that controls the transparency of the reference layer.
+>- When a new image is copied to the reference layer, transparency is readjusted to 50%.
 
 
-# 캔버스 크기 조절
-이미지의 각 가장자리 중심에 작은 점 버튼을 누른후 크기를 조절하시면 됩니다.
+# Adjust canvas size
+You can adjust the size by pressing the small dot button at the center of each edge of the image.
