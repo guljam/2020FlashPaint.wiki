@@ -151,7 +151,7 @@ Adjust pen opacity
 >![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) A bar that can control the replay speed.
 >- Not active if playback time is short.
 
-## 캡쳐 모드
+## Capture mode
 >![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) Exit capture mode.
 
 >![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) Save the full image.
