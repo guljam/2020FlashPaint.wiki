@@ -90,6 +90,7 @@
 - 색 뽑기 툴로 사용한 색은 저장하지 않습니다.
 
 # 상단 메뉴
+## 그리기 모드 메뉴
 >![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
 >![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png) 리플레이 모드, 그리기 모드로 변경하는 버튼입니다.
 
@@ -122,8 +123,35 @@
 >![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
 >- 언어별로 메뉴얼을 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
 
-## 리플레이 모드 / 그리기 모드
-모드를 변경하는 버튼입니다.
+## 리플레이 모드 메뉴
+
+>![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) 현재 그려지고 있는 이미지를 캡쳐 하는 버튼 입니다.
+
+>![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) 다시 녹화 하는 버튼입니다.
+>- 새 파일을 만드는 것과 같은 기능이지만, 이 버튼을 누른 시점의 이미지 부터 그린다는 것이 다릅니다.
+
+>![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) 수퍼-되돌리기 버튼입니다. 특정 지점부터 되돌리기(undo) 한 후에 다시 그리기가 가능합니다.
+>- 그리기 모드에서는 되돌리기(undo)기능이 수 회로 제한되어 있지만 수퍼-되돌리기는 처음 시점까지 되돌아 갈 수 있습니다.
+>- 프레임 탐색막대에서 원하는 시점으로 이동한 후에 이 버튼을 2번 누르세요. 실행한 후에는 선택한 시점 이후의 데이터가 완전히 삭제됩니다.
+
+>![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) 데이터 앞부분 자르기 버튼입니다.
+>- 이 버튼은 특정 시점의 앞부분의 데이터를 지울때 사용합니다. 수퍼-되돌리기 기능과 같이 사용하면 동영상의 앞뒤를 잘라내는 것 처럼 리플레이 데이터를 편집 할 수 있습니다.
+>- 실행하면 지워진 데이터는 복원할 수 없으니 주의해서 사용하세요.
+
+
+>![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) 캔버스를 확대/축소하는 버튼입니다.
+
+
+>![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) 캔버스를 회전하는 버튼입니다. 클릭한 후 드죄우로 드래그 하세요.
+
+>![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) 리플레이를 스트로크 단위로 이동하는 버튼입니다. 이 버튼을 오른쪽 클릭하거나, `Shift`키를 누른채로 클릭하면 1프레임 단위로 탐색할 수 있습니다.
+
+>![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) 리플레이 재생 속도를 조절 할 수 있는 막대 입니다.
+>- 재생시간이 짧은 경우에는 활성화되지 않습니다.
+
+
+
+
 
 ## 캡쳐 모드
 이미지 일부만 저장하고 싶거나, 리플레이 모드에서 그려지고 있는 이미지를 저장하고 싶을때 이 버튼을 누르세요
