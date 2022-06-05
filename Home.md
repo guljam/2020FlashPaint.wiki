@@ -89,11 +89,67 @@
 - 색을 선택한후 컬러 히스토리에 커서를 이동한 후 오른쪽 클릭을 하면 색을 수동으로 등록할 수 있습니다.
 - 색 뽑기 툴로 사용한 색은 저장하지 않습니다.
 
-- paper : 배경색을 변경합니다
-- pen : 펜색을 변경합니다.
-
 # 상단 메뉴
-![topbar3](https://user-images.githubusercontent.com/15816034/172024743-39842399-8d39-4930-b23c-dd4e011ce9ee.png)
+![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
+![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png)
+
+- 리플레이 모드, 그리기 모드로 변경하는 버튼입니다.
+
+![top2](https://user-images.githubusercontent.com/15816034/172030683-7ccb08e5-1db5-49c4-9631-c1c4d21fff26.png)
+
+- 캡쳐모드로 변경하는 버튼입니다.
+
+
+![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png)
+
+- 저장 버튼입니다.처음 저장할 때만 경로와 이름을 묻고, 그 다음에는 자동으로 저장하게 됩니다.
+- 새로운 경로와 이름으로 저장하고 싶다면, 저장 버튼을 오른쪽 클릭하거나 단축키 `Ctrl+Shift+S`를 누르세요.
+- *.png 파일과 *.2020 파일, 2개를 저장합니다. 2020 확장자의 파일은 이미지와 리플레이 데이터를 담고 있습니다. 이어서 그릴경우 *.2020 파일을 불러오는것을 권장합니다.
+
+
+![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png)
+
+- 불러오기 버튼입니다. *.2020 파일과, *.png, *.gif, *.jpg파일을 불러올 수 있습니다.
+- 파일을 드래그 & 드롭으로 창에 끌어놓아 불러올 수도 있습니다.
+- 프로그램에서 지원하는 최대 해상도는 2000x2000이며, 이미지가 이 해상도를 넘을 시 강제로 리사이즈 됩니다.
+- 이 버튼을 오른쪽 클릭하거나, 단축키 `Ctrl+Shift+O`를 누르면 참고 레이어에 이미지를 불러올 수 있습니다.
+
+
+![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png)
+
+- 클립보드에 복사된 이미지가 있으면 이 버튼이 활성화 됩니다. 이 버튼을 두 번 누르거나 단축키 `Ctrl+V`를 두 번 누르면 이미지를 불러옵니다
+
+
+![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png)
+
+- 새 파일을 만드는 버튼입니다. 단축키 `ESC` 또는 `Delete`를 두 번 눌러도 됩니다.
+- 새 파일이 만들어지면 기존 이미지와 리플레이 데이터가 완전히 사라지게 되니 사용하기 전에 데이터를 저장하세요.
+
+![top7](https://user-images.githubusercontent.com/15816034/172030688-4ea49673-d713-43e0-a183-c44a3e64f53e.png)
+
+- 격자 표시 버튼입니다. 누를때 마다 격자 간격이 변하거나 꺼집니다.
+
+![top8](https://user-images.githubusercontent.com/15816034/172030689-a9b4d7f1-94f3-4d62-9201-f90a6be0b898.png)
+
+- 툴 메뉴 위치를 좌/우로 변경하는 버튼입니다.
+
+![top9](https://user-images.githubusercontent.com/15816034/172030690-fd0b5d3f-943a-4b56-a8af-77a4c6fa2ea4.png)
+
+- 툴 메뉴를 감추는 버튼입니다.
+- 커서를 창의 가장자리에 가져가면 툴 메뉴가 보여집니다.
+
+
+![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png)
+
+- 인터페이스의 색깔을 바꾸는 버튼입니다.
+
+![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png)
+
+- 프로그램 정보를 보여주는 버튼입니다.
+- 언어별로 메뉴얼을 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
+
+
+
 ## 리플레이 모드 / 그리기 모드
 모드를 변경하는 버튼입니다.
 
