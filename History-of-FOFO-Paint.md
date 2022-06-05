@@ -13,7 +13,7 @@ drawr에서 불편한 점을 약간 개선해 drawr+라는 이름으로 github�
 
 ![drawrhtml5](https://user-images.githubusercontent.com/15816034/172043252-0ad12fed-5daa-442b-8c38-7bfcb9ef3761.png)
 
-(당시 카피한 HTML5버전의 drawr페인터의 모습)
+(당시 카피한 HTML5버전의 drawr오에카키 툴)
 
 80%정도 완성이 되자 트위터에 내가 이런걸 만들고 있다라고 올리니 픽시브 본사에서 인터뷰를 요청해 이것은 디자인이 완전히 똑같고 보안문제들 여러가지가 있어서 올리지 말라하더군요 디자인만 변경해서 내면 괜찮다구요.
 
