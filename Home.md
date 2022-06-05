@@ -162,3 +162,26 @@
 
 >![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
 
+# 참고 레이어 사용법
+- FOFO페인트는 그림을 그릴 수 있는 본 레이어가 하나있고, 참고 레이어는 본 레이어 아랫쪽에 위치합니다.
+- 말 그대로 참고만 할 수 있는 레이어로 깔끔하게 선을 따거나 할때 쓰이는 레이어입니다.
+- 툴 메뉴에서 참고레이어(Reference layer)를 선택하면 창이 뜹니다.
+
+>![ref1](https://user-images.githubusercontent.com/15816034/172031885-570f0c39-afdd-4893-a806-31cbfbc3d159.png) 현재의 이미지를 참고 레이어로 이동시키는 버튼입니다.
+>- Undo버튼을 누르면 사라진 이미지를 복원 할 수 있습니다.
+>- 본 레이어에 밑그림을 그리고 이 버튼을 눌러 이미지를 참고 레이어로 보낸다음, 그 그림을 참고하여 깔끔하게 그림을 그릴 수 있습니다.
+
+![ref2](https://user-images.githubusercontent.com/15816034/172031887-b4bcd7ca-7d65-40e1-95d1-ad2cb350d339.png) 참고 레이어에 다른 이미지를 불러오는 버튼입니다.
+>- 트레이싱 연습을 하고자 할때 이미지를 이 버튼을 이용하여 이미지를 불러옵니다.
+
+>![ref3](https://user-images.githubusercontent.com/15816034/172031888-515b753c-9d8b-4d6a-b03c-16891d27dde9.png) 클립보드에 복사된 이미지를 참고레이어로 복사 하는 버튼입니다
+>- 클립보드에 복사된 이미지가 있을경우 이 버튼이 활성화 됩니다.
+
+>![ref5](https://user-images.githubusercontent.com/15816034/172031890-968b6647-e8af-49ad-b6ed-6bb545eeb6ce.png) 메모리 트레이닝 버튼입니다.
+>- 이 버튼을 눌러 눈이 감겨지게 되면 그림을 그릴 때마다 참고 레이어가 보이지 않게됩니다. 트레이싱 연습을 할 때 형태를 기억하는 연습을 할 수 있습니다.
+
+>![ref6](https://user-images.githubusercontent.com/15816034/172031891-f2ff7470-a28e-4fea-8617-954a71a2e7af.png) 참고레이어의 이미지를 지우는 버튼입니다.
+
+>![ref7](https://user-images.githubusercontent.com/15816034/172032165-11d5e768-687e-4b4f-8e86-136e0c9e3c9a.png) 참고레이어의 투명도를 조절하는 막대입니다.
+>- 참고 레이어에 새로운 이미지가 복사되면 투명도가 50%로 재조정 됩니다.
+
