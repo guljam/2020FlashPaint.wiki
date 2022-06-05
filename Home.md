@@ -150,7 +150,7 @@
 >- 재생시간이 짧은 경우에는 활성화되지 않습니다.
 
 ## 캡쳐 모드
->![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) 캡쳐모드를 종료하는 나가기 버튼입니다.
+>![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) 캡쳐모드를 종료하는 버튼입니다.
 
 >![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) 전체 이미지를 저장하는 버튼입니다.
 >- 캡쳐 모드에서 이미지에 클릭+드래그로 영역을 지정하여 저장할 수도 있습니다.
