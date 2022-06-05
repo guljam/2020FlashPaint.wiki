@@ -1,5 +1,4 @@
-2020년 브라우저에서 플래시 지원이 종료되고 많은 저에게 많은 추억을 만들어 주었던 pixiv drawr와 pixiv chat이 pixiv sketch로 통합되면서
-pixiv drawr는 pixiv sketch의 심플드로우모드로, pixiv chat은 skech live로 그 명맥을 잇게 되었습니다.
+2020년 브라우저에서 플래시 지원이 종료되고 pixiv drawr는 pixiv sketch의 심플 드로우모드로, pixiv chat은 skech live로 그 명맥을 잇게 되었습니다.
 
 pixiv drawr와 pixiv chat은 많은 사람들과 실시간으로 그림으로 소통하는 창구였고. 저는 이곳에서 좋은 추억을 많이 만들었습니다.
 
