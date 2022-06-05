@@ -1,1 +1,1 @@
-Welcome to the 2020FlashPaint wiki!
+FOFO paint manual
