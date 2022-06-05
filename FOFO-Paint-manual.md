@@ -88,6 +88,7 @@ Adjust pen opacity
 
 - Color History stores up to 10 used colors.
 - After selecting a color, you can register the color manually by right-click.
+- The color used by eye-dropper tool is not saved.
 
 # Top menu
 ## Draw mode
