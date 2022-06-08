@@ -129,7 +129,7 @@
 ![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) 현재 그려지고 있는 이미지를 캡쳐 하는 버튼 입니다.
 
 ![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) 다시 녹화 하는 버튼입니다.
-- 새 파일을 만드는 것과 같은 기능이지만, 이 버튼을 누른 시점의 이미지 부터 그린다는 것이 다릅니다.
+- 새 파일을 만드는 것과 같은 기능이지만, 이 버튼을 누른 시점의 이미지부터 그린다는 것이 다릅니다.
 
 ![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) 수퍼-되돌리기 버튼입니다. 특정 지점부터 되돌리기(undo) 한 후에 다시 그리기가 가능합니다.
 - 프레임 탐색막대에서 원하는 시점으로 이동한 후에 이 버튼을 2번 누르세요. 실행한 후에는 선택한 시점 이후의 데이터가 완전히 삭제됩니다.
