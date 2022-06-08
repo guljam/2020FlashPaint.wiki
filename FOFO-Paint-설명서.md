@@ -91,99 +91,99 @@
 
 # 상단 메뉴
 ## 그리기 모드
->![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
->![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png) 리플레이 모드, 그리기 모드로 변경하는 버튼입니다.
+![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
+![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png) 리플레이 모드, 그리기 모드로 변경하는 버튼입니다.
 
->![top2](https://user-images.githubusercontent.com/15816034/172030683-7ccb08e5-1db5-49c4-9631-c1c4d21fff26.png) 캡쳐모드로 변경하는 버튼입니다.
+![top2](https://user-images.githubusercontent.com/15816034/172030683-7ccb08e5-1db5-49c4-9631-c1c4d21fff26.png) 캡쳐모드로 변경하는 버튼입니다.
 
->![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) 저장 버튼입니다.처음 저장할 때만 경로와 이름을 묻고, 그 다음에는 자동으로 저장하게 됩니다.
->- 새로운 경로와 이름으로 저장하고 싶다면, 저장 버튼을 오른쪽 클릭하거나 단축키 `Ctrl+Shift+S`를 누르세요.
->- *.png 파일과 *.2020 파일, 2개를 저장합니다. 2020 확장자의 파일은 이미지와 리플레이 데이터를 담고 있습니다. 이어서 그릴경우 *.2020 파일을 불러오는것을 권장합니다.
+![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) 저장 버튼입니다.처음 저장할 때만 경로와 이름을 묻고, 그 다음에는 자동으로 저장하게 됩니다.
+- 새로운 경로와 이름으로 저장하고 싶다면, 저장 버튼을 오른쪽 클릭하거나 단축키 `Ctrl+Shift+S`를 누르세요.
+- *.png 파일과 *.2020 파일, 2개를 저장합니다. 2020 확장자의 파일은 이미지와 리플레이 데이터를 담고 있습니다. 이어서 그릴경우 *.2020 파일을 불러오는것을 권장합니다.
 
->![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) 불러오기 버튼입니다. *.2020 파일과, *.png, *.gif, *.jpg파일을 불러올 수 있습니다.
->- 파일을 드래그 & 드롭으로 창에 끌어놓아 불러올 수도 있습니다.
->- 프로그램에서 지원하는 최대 해상도는 2000x2000이며, 이미지가 이 해상도를 넘을 시 강제로 리사이즈 됩니다.
->- 이 버튼을 오른쪽 클릭하거나, 단축키 `Ctrl+Shift+O`를 누르면 참고 레이어에 이미지를 불러올 수 있습니다.
+![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) 불러오기 버튼입니다. *.2020 파일과, *.png, *.gif, *.jpg파일을 불러올 수 있습니다.
+- 파일을 드래그 & 드롭으로 창에 끌어놓아 불러올 수도 있습니다.
+- 프로그램에서 지원하는 최대 해상도는 2000x2000이며, 이미지가 이 해상도를 넘을 시 강제로 리사이즈 됩니다.
+- 이 버튼을 오른쪽 클릭하거나, 단축키 `Ctrl+Shift+O`를 누르면 참고 레이어에 이미지를 불러올 수 있습니다.
 
-> ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) 클립보드에 복사된 이미지가 있으면 이 버튼이 활성화 됩니다.
->- 이 버튼을 두 번 누르거나 단축키 `Ctrl+V`를 두 번 누르면 이미지를 불러옵니다.
+![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) 클립보드에 복사된 이미지가 있으면 이 버튼이 활성화 됩니다.
+- 이 버튼을 두 번 누르거나 단축키 `Ctrl+V`를 두 번 누르면 이미지를 불러옵니다.
 
->![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) 새 파일을 만드는 버튼입니다. 단축키 `ESC` 또는 `Delete`를 두 번 눌러도 됩니다.
->- 새 파일이 만들어지면 기존 이미지와 리플레이 데이터가 완전히 사라지게 되니 사용하기 전에 데이터를 저장하세요.
+![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) 새 파일을 만드는 버튼입니다. 단축키 `ESC` 또는 `Delete`를 두 번 눌러도 됩니다.
+- 새 파일이 만들어지면 기존 이미지와 리플레이 데이터가 완전히 사라지게 되니 사용하기 전에 데이터를 저장하세요.
 
->![top7](https://user-images.githubusercontent.com/15816034/172030688-4ea49673-d713-43e0-a183-c44a3e64f53e.png) 격자 표시 버튼입니다. 누를때 마다 격자 간격이 변하거나 꺼집니다.
+![top7](https://user-images.githubusercontent.com/15816034/172030688-4ea49673-d713-43e0-a183-c44a3e64f53e.png) 격자 표시 버튼입니다. 누를때 마다 격자 간격이 변하거나 꺼집니다.
 
->![top8](https://user-images.githubusercontent.com/15816034/172030689-a9b4d7f1-94f3-4d62-9201-f90a6be0b898.png) 툴 메뉴 위치를 좌/우로 변경하는 버튼입니다.
+![top8](https://user-images.githubusercontent.com/15816034/172030689-a9b4d7f1-94f3-4d62-9201-f90a6be0b898.png) 툴 메뉴 위치를 좌/우로 변경하는 버튼입니다.
 
->![top9](https://user-images.githubusercontent.com/15816034/172030690-fd0b5d3f-943a-4b56-a8af-77a4c6fa2ea4.png) 툴 메뉴를 감추는 버튼입니다.
->- 커서를 창의 가장자리에 가져가면 툴 메뉴가 보여집니다.
+![top9](https://user-images.githubusercontent.com/15816034/172030690-fd0b5d3f-943a-4b56-a8af-77a4c6fa2ea4.png) 툴 메뉴를 감추는 버튼입니다.
+- 커서를 창의 가장자리에 가져가면 툴 메뉴가 보여집니다.
 
->![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) 인터페이스의 색깔을 바꾸는 버튼입니다.
+![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) 인터페이스의 색깔을 바꾸는 버튼입니다.
 
->![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
->- 언어별로 메뉴얼을 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
->- Shift키를 누른 상태에서 창을 닫아도 앱이 초기화 됩니다.
+![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
+- 언어별로 메뉴얼을 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
+- Shift키를 누른 상태에서 창을 닫아도 앱이 초기화 됩니다.
 
 ## 리플레이 모드
 
->![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) 현재 그려지고 있는 이미지를 캡쳐 하는 버튼 입니다.
+![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) 현재 그려지고 있는 이미지를 캡쳐 하는 버튼 입니다.
 
->![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) 다시 녹화 하는 버튼입니다.
->- 새 파일을 만드는 것과 같은 기능이지만, 이 버튼을 누른 시점의 이미지 부터 그린다는 것이 다릅니다.
+![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) 다시 녹화 하는 버튼입니다.
+- 새 파일을 만드는 것과 같은 기능이지만, 이 버튼을 누른 시점의 이미지 부터 그린다는 것이 다릅니다.
 
->![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) 수퍼-되돌리기 버튼입니다. 특정 지점부터 되돌리기(undo) 한 후에 다시 그리기가 가능합니다.
->- 프레임 탐색막대에서 원하는 시점으로 이동한 후에 이 버튼을 2번 누르세요. 실행한 후에는 선택한 시점 이후의 데이터가 완전히 삭제됩니다.
->- 그리기 모드에서 계속 되돌리기(undo)를 하면 자동적으로 수퍼 되돌리기 모드로 진입합니다. 그 후에 원하는 지점을 선택 후 OK버튼을 누르세요.
+![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) 수퍼-되돌리기 버튼입니다. 특정 지점부터 되돌리기(undo) 한 후에 다시 그리기가 가능합니다.
+- 프레임 탐색막대에서 원하는 시점으로 이동한 후에 이 버튼을 2번 누르세요. 실행한 후에는 선택한 시점 이후의 데이터가 완전히 삭제됩니다.
+- 그리기 모드에서 계속 되돌리기(undo)를 하면 자동적으로 수퍼 되돌리기 모드로 진입합니다. 그 후에 원하는 지점을 선택 후 OK버튼을 누르세요.
 
->![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) 데이터 앞부분 자르기 버튼입니다.
->- 이 버튼은 특정 시점의 앞부분의 데이터를 지울때 사용합니다. 수퍼-되돌리기 기능과 같이 사용하면 동영상의 앞뒤를 잘라내는 것 처럼 리플레이 데이터를 편집 할 수 있습니다.
->- 실행하면 지워진 데이터는 복원할 수 없으니 주의해서 사용하세요.
-
-
->![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) 캔버스를 확대/축소하는 버튼입니다.
+![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) 데이터 앞부분 자르기 버튼입니다.
+- 이 버튼은 특정 시점의 앞부분의 데이터를 지울때 사용합니다. 수퍼-되돌리기 기능과 같이 사용하면 동영상의 앞뒤를 잘라내는 것 처럼 리플레이 데이터를 편집 할 수 있습니다.
+- 실행하면 지워진 데이터는 복원할 수 없으니 주의해서 사용하세요.
 
 
->![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) 캔버스를 회전하는 버튼입니다. 클릭한 후 드죄우로 드래그 하세요.
+![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) 캔버스를 확대/축소하는 버튼입니다.
 
->![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) 리플레이를 스트로크 단위로 이동하는 버튼입니다. 이 버튼을 오른쪽 클릭하거나, `Shift`키를 누른채로 클릭하면 1프레임 단위로 탐색할 수 있습니다.
 
->![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) 리플레이 재생 속도를 조절 할 수 있는 막대 입니다.
->- 재생시간이 짧은 경우에는 활성화되지 않습니다.
+![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) 캔버스를 회전하는 버튼입니다. 클릭한 후 드죄우로 드래그 하세요.
+
+![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) 리플레이를 스트로크 단위로 이동하는 버튼입니다. 이 버튼을 오른쪽 클릭하거나, `Shift`키를 누른채로 클릭하면 1프레임 단위로 탐색할 수 있습니다.
+
+![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) 리플레이 재생 속도를 조절 할 수 있는 막대 입니다.
+- 재생시간이 짧은 경우에는 활성화되지 않습니다.
 
 ## 캡쳐 모드
->![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) 캡쳐모드를 종료하는 버튼입니다.
+![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) 캡쳐모드를 종료하는 버튼입니다.
 
->![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) 전체 이미지를 저장하는 버튼입니다.
->- 캡쳐 모드에서 이미지에 클릭+드래그로 영역을 지정하여 저장할 수도 있습니다.
+![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) 전체 이미지를 저장하는 버튼입니다.
+- 캡쳐 모드에서 이미지에 클릭+드래그로 영역을 지정하여 저장할 수도 있습니다.
 
->![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) 이미지를 회전하는 버튼입니다.
+![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) 이미지를 회전하는 버튼입니다.
 
->![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) 이미지를 좌/우 반전하는 버튼입니다.
+![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) 이미지를 좌/우 반전하는 버튼입니다.
 
->![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
+![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
 
 # 참고 레이어 사용법
 - FOFO페인트는 그림을 그릴 수 있는 본 레이어가 하나있고, 참고 레이어는 본 레이어 아랫쪽에 위치합니다.
 - 말 그대로 참고만 할 수 있는 레이어로 깔끔하게 선을 따거나 할때 쓰이는 레이어입니다.
 - 툴 메뉴에서 참고레이어(Reference layer)를 선택하면 창이 뜹니다.
 
->![ref1](https://user-images.githubusercontent.com/15816034/172031885-570f0c39-afdd-4893-a806-31cbfbc3d159.png) 현재의 이미지를 참고 레이어로 이동시키는 버튼입니다.
->- Undo버튼을 누르면 사라진 이미지를 복원 할 수 있습니다.
->- 본 레이어에 밑그림을 그리고 이 버튼을 눌러 이미지를 참고 레이어로 보낸다음, 그 그림을 참고하여 깔끔하게 그림을 그릴 수 있습니다.
+![ref1](https://user-images.githubusercontent.com/15816034/172031885-570f0c39-afdd-4893-a806-31cbfbc3d159.png) 현재의 이미지를 참고 레이어로 이동시키는 버튼입니다.
+- Undo버튼을 누르면 사라진 이미지를 복원 할 수 있습니다.
+- 본 레이어에 밑그림을 그리고 이 버튼을 눌러 이미지를 참고 레이어로 보낸다음, 그 그림을 참고하여 깔끔하게 그림을 그릴 수 있습니다.
 
 ![ref2](https://user-images.githubusercontent.com/15816034/172031887-b4bcd7ca-7d65-40e1-95d1-ad2cb350d339.png) 참고 레이어에 다른 이미지를 불러오는 버튼입니다.
->- 트레이싱 연습을 하고자 할때 이미지를 이 버튼을 이용하여 이미지를 불러옵니다.
+- 트레이싱 연습을 하고자 할때 이미지를 이 버튼을 이용하여 이미지를 불러옵니다.
 
->![ref3](https://user-images.githubusercontent.com/15816034/172031888-515b753c-9d8b-4d6a-b03c-16891d27dde9.png) 클립보드에 복사된 이미지를 참고레이어로 복사 하는 버튼입니다
->- 클립보드에 복사된 이미지가 있을경우 이 버튼이 활성화 됩니다.
+![ref3](https://user-images.githubusercontent.com/15816034/172031888-515b753c-9d8b-4d6a-b03c-16891d27dde9.png) 클립보드에 복사된 이미지를 참고레이어로 복사 하는 버튼입니다
+- 클립보드에 복사된 이미지가 있을경우 이 버튼이 활성화 됩니다.
 
->![ref5](https://user-images.githubusercontent.com/15816034/172031890-968b6647-e8af-49ad-b6ed-6bb545eeb6ce.png) 메모리 트레이닝 버튼입니다.
->- 이 버튼을 눌러 눈이 감겨지게 되면 그림을 그릴 때마다 참고 레이어가 보이지 않게됩니다. 트레이싱 연습을 할 때 형태를 기억하는 연습을 할 수 있습니다.
+![ref5](https://user-images.githubusercontent.com/15816034/172031890-968b6647-e8af-49ad-b6ed-6bb545eeb6ce.png) 메모리 트레이닝 버튼입니다.
+- 이 버튼을 눌러 눈이 감겨지게 되면 그림을 그릴 때마다 참고 레이어가 보이지 않게됩니다. 트레이싱 연습을 할 때 형태를 기억하는 연습을 할 수 있습니다.
 
->![ref6](https://user-images.githubusercontent.com/15816034/172031891-f2ff7470-a28e-4fea-8617-954a71a2e7af.png) 참고레이어의 이미지를 지우는 버튼입니다.
+![ref6](https://user-images.githubusercontent.com/15816034/172031891-f2ff7470-a28e-4fea-8617-954a71a2e7af.png) 참고레이어의 이미지를 지우는 버튼입니다.
 
->![ref7](https://user-images.githubusercontent.com/15816034/172032165-11d5e768-687e-4b4f-8e86-136e0c9e3c9a.png) 참고레이어의 투명도를 조절하는 막대입니다.
->- 참고 레이어에 새로운 이미지가 복사되면 투명도가 50%로 재조정 됩니다.
+![ref7](https://user-images.githubusercontent.com/15816034/172032165-11d5e768-687e-4b4f-8e86-136e0c9e3c9a.png) 참고레이어의 투명도를 조절하는 막대입니다.
+- 참고 레이어에 새로운 이미지가 복사되면 투명도가 50%로 재조정 됩니다.
 
 
 # 캔버스 크기 조절
