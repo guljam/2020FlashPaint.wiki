@@ -48,7 +48,7 @@ undo | `Z` or `.` | redo | `X` or `,`
 ## Replay mode shortcuts
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑` or `F` `V` or `H` `N`
+Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑``↓` or `F` `V` or `H` `N`
 frame search in stroke units | `←` `→` or `Z` `X` or `.` `,`| Navigation by frame | Press `Shift` while pressing the item key on the left
 Re-record from current image|`F4` or `Ctrl+C` or `Ctrl+M`|
 Super-undo|`F5` or `Ctrl+Z` or `Ctrl+`.`| Delete front replay data | `F6` or `Ctrl+X` or `Ctrl+,`
