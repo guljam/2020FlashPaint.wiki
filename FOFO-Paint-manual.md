@@ -92,99 +92,99 @@ Adjust pen opacity
 
 # Top menu
 ## Draw mode
->![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
->![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png) This button changes to replay mode and drawing mode.
+![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
+![top1-1](https://user-images.githubusercontent.com/15816034/172030709-76a58bd2-f5fd-459b-b43a-3a33043fbab2.png) This button changes to replay mode and drawing mode.
 
->![top2](https://user-images.githubusercontent.com/15816034/172030683-7ccb08e5-1db5-49c4-9631-c1c4d21fff26.png) Button to change to capture mode.
+![top2](https://user-images.githubusercontent.com/15816034/172030683-7ccb08e5-1db5-49c4-9631-c1c4d21fff26.png) Button to change to capture mode.
 
->![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) This is the Save button.The path and name are asked only for the first save, and then automatically save.
->- Right-click the Save button or press the shortcut 'Ctrl+Shift+S' if you want to save it with a new path and name.
->- It makes *.png files and *.2020 files. The *.2020 file contains images and replay data. If you continue to draw we recommend that you load the *.2020 file
+![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) This is the Save button.The path and name are asked only for the first save, and then automatically save.
+- Right-click the Save button or press the shortcut 'Ctrl+Shift+S' if you want to save it with a new path and name.
+- It makes *.png files and *.2020 files. The *.2020 file contains images and replay data. If you continue to draw we recommend that you load the *.2020 file
 
->![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) This is the Load button. You can load *.2020 files and *.png, *.gif, *.jpg files.
->- You can also drag and drop files to load image.
->- The maximum resolution supported by the program is 2000x2000. If the image exceeds this resolution, it will be forcibly resized.
->- Right-click this button or press the shortcut 'Ctrl+Shift+O' to load the image into the reference layer.
+![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) This is the Load button. You can load *.2020 files and *.png, *.gif, *.jpg files.
+- You can also drag and drop files to load image.
+- The maximum resolution supported by the program is 2000x2000. If the image exceeds this resolution, it will be forcibly resized.
+- Right-click this button or press the shortcut 'Ctrl+Shift+O' to load the image into the reference layer.
 
-> ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) If there is a copied image on the clipboard, this button is activated.
->- Press this button twice or press the shortcut 'Ctrl+V' twice to load the image.
+ ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) If there is a copied image on the clipboard, this button is activated.
+- Press this button twice or press the shortcut 'Ctrl+V' twice to load the image.
 
->![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) The button to create a new file. You can press the shortcut 'ESC' or 'Delete' twice.
->- When a new file is created, the existing image and replay data will delet completely, so save the data before using it.
+![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) The button to create a new file. You can press the shortcut 'ESC' or 'Delete' twice.
+- When a new file is created, the existing image and replay data will delet completely, so save the data before using it.
 
->![top7](https://user-images.githubusercontent.com/15816034/172030688-4ea49673-d713-43e0-a183-c44a3e64f53e.png) Grid display button. Each press changes or turns off the grid spacing.
+![top7](https://user-images.githubusercontent.com/15816034/172030688-4ea49673-d713-43e0-a183-c44a3e64f53e.png) Grid display button. Each press changes or turns off the grid spacing.
 
->![top8](https://user-images.githubusercontent.com/15816034/172030689-a9b4d7f1-94f3-4d62-9201-f90a6be0b898.png) Button to change the tool menu position to left and right.
+![top8](https://user-images.githubusercontent.com/15816034/172030689-a9b4d7f1-94f3-4d62-9201-f90a6be0b898.png) Button to change the tool menu position to left and right.
 
->![top9](https://user-images.githubusercontent.com/15816034/172030690-fd0b5d3f-943a-4b56-a8af-77a4c6fa2ea4.png) This button that hides the tool menu.
->- Move the cursor to the edge of the window to see the Tools menu.
+![top9](https://user-images.githubusercontent.com/15816034/172030690-fd0b5d3f-943a-4b56-a8af-77a4c6fa2ea4.png) This button that hides the tool menu.
+- Move the cursor to the edge of the window to see the Tools menu.
 
->![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) This button that changes the color of the interface.
+![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) This button that changes the color of the interface.
 
->![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) This Button that shows program information.
->- You can view the manual by language and there is a button to initialize the app.
->- The app is initialized even if you press `Shift` and close the window.
+![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) This Button that shows program information.
+- You can view the manual by language and there is a button to initialize the app.
+- The app is initialized even if you press `Shift` and close the window.
 
 ## Replay mode
 
->![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) This button captures the image currently being drawn.
+![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) This button captures the image currently being drawn.
 
->![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) This is the re-record button 
->- It's the same function as creating a new file, but drawing from the image you want
+![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) This is the re-record button 
+- It's the same function as creating a new file, but drawing from the image you want
 
->![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) Super-undo button. You can redraw after you undo it from a particular point.
->- Go to the desired point in the frame navigation bar and press this button twice. After clicking, the data after the selected point in time is completely deleted.
->- If you continue to undo in drawing mode, you will automatically enter super-undo mode. After that, select the desired point and press the OK button.
+![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) Super-undo button. You can redraw after you undo it from a particular point.
+- Go to the desired point in the frame navigation bar and press this button twice. After clicking, the data after the selected point in time is completely deleted.
+- If you continue to undo in drawing mode, you will automatically enter super-undo mode. After that, select the desired point and press the OK button.
 
->![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) This button that erases the front of the replay data.
->- This button is used to erase data at the beginning of a particular point in time. When used with the Super-undo function, you can edit the replay data as if you were cutting the front and back of a movie.
->- If executed, the erased data cannot be restored, so use it carefully.
-
-
->![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) Zoom in/out canvas
+![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) This button that erases the front of the replay data.
+- This button is used to erase data at the beginning of a particular point in time. When used with the Super-undo function, you can edit the replay data as if you were cutting the front and back of a movie.
+- If executed, the erased data cannot be restored, so use it carefully.
 
 
->![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) Rotates the canvas. Click and drag 
+![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) Zoom in/out canvas
 
->![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) this button that draw image by stroke unit. Right-click this button, or press and hold the 'Shift' key to draw by 1 frame.
 
->![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) A bar that can control the replay speed.
->- Not active if playback time is short.
+![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) Rotates the canvas. Click and drag 
+
+![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) this button that draw image by stroke unit. Right-click this button, or press and hold the 'Shift' key to draw by 1 frame.
+
+![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) A bar that can control the replay speed.
+- Not active if playback time is short.
 
 ## Capture mode
->![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) Exit capture mode.
+![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) Exit capture mode.
 
->![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) Save the full image.
->- In capture mode, you can also save images by specifying areas with click+drag.
+![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) Save the full image.
+- In capture mode, you can also save images by specifying areas with click+drag.
 
->![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) Rotate image
+![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) Rotate image
 
->![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) Flip image horizontal.
+![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) Flip image horizontal.
 
->![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) Transparent background ON/OFF.
+![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) Transparent background ON/OFF.
 
 # Reference layer
 - The FOFO paint has one main layer for drawing, and the reference layer is located below the main layer.
 - It's literally a layer that you can only refer to and it's used to draw lines neatly.
 - Select Reference layer from the Tools menu to display a window.
 
->![ref1](https://user-images.githubusercontent.com/15816034/172031885-570f0c39-afdd-4893-a806-31cbfbc3d159.png) Button to transfer current image to the reference layer.
->- Press the Undo button to restore the original image.
->- Draw a sketch on this layer, press this button to transfer image to the reference layer, and draw clean by referring to the image of the reference layer.
+![ref1](https://user-images.githubusercontent.com/15816034/172031885-570f0c39-afdd-4893-a806-31cbfbc3d159.png) Button to transfer current image to the reference layer.
+- Press the Undo button to restore the original image.
+- Draw a sketch on this layer, press this button to transfer image to the reference layer, and draw clean by referring to the image of the reference layer.
 
 ![ref2](https://user-images.githubusercontent.com/15816034/172031887-b4bcd7ca-7d65-40e1-95d1-ad2cb350d339.png) This is a button that loads another image into reference layer.
->- When you want to practice tracing, use this button to load the image.
+- When you want to practice tracing, use this button to load the image.
 
->![ref3](https://user-images.githubusercontent.com/15816034/172031888-515b753c-9d8b-4d6a-b03c-16891d27dde9.png) Button to copy images copied to the clipboard to the reference layer
->- This button is activated if there is a copied image on the clipboard.
+![ref3](https://user-images.githubusercontent.com/15816034/172031888-515b753c-9d8b-4d6a-b03c-16891d27dde9.png) Button to copy images copied to the clipboard to the reference layer
+- This button is activated if there is a copied image on the clipboard.
 
->![ref5](https://user-images.githubusercontent.com/15816034/172031890-968b6647-e8af-49ad-b6ed-6bb545eeb6ce.png) Memory training button.
->- If you press this button to close eye, the reference layer becomes invisible each time you draw. When you practice image trace, you can practice remembering the shape.
+![ref5](https://user-images.githubusercontent.com/15816034/172031890-968b6647-e8af-49ad-b6ed-6bb545eeb6ce.png) Memory training button.
+- If you press this button to close eye, the reference layer becomes invisible each time you draw. When you practice image trace, you can practice remembering the shape.
 
->![ref6](https://user-images.githubusercontent.com/15816034/172031891-f2ff7470-a28e-4fea-8617-954a71a2e7af.png) Delete image of reference layer
+![ref6](https://user-images.githubusercontent.com/15816034/172031891-f2ff7470-a28e-4fea-8617-954a71a2e7af.png) Delete image of reference layer
 
->![ref7](https://user-images.githubusercontent.com/15816034/172032165-11d5e768-687e-4b4f-8e86-136e0c9e3c9a.png)A bar that controls the transparency of the reference layer.
->- When a new image is copied to the reference layer, transparency is readjusted to 50%.
+![ref7](https://user-images.githubusercontent.com/15816034/172032165-11d5e768-687e-4b4f-8e86-136e0c9e3c9a.png)A bar that controls the transparency of the reference layer.
+- When a new image is copied to the reference layer, transparency is readjusted to 50%.
 
 
 # Adjust canvas size
