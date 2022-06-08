@@ -133,8 +133,8 @@ Adjust pen opacity
 >- It's the same function as creating a new file, but drawing from the image you want
 
 >![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) Super-undo button. You can redraw after you undo it from a particular point.
->- In drawing mode, the undo function is limited to several times, but super-undo can revert to the first point.
 >- Go to the desired point in the frame navigation bar and press this button twice. After clicking, the data after the selected point in time is completely deleted.
+>- If you continue to undo in drawing mode, you will automatically enter super-undo mode. After that, select the desired point and press the OK button.
 
 >![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) This button that erases the front of the replay data.
 >- This button is used to erase data at the beginning of a particular point in time. When used with the Super-undo function, you can edit the replay data as if you were cutting the front and back of a movie.
