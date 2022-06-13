@@ -50,8 +50,8 @@ Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
 Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑``↓` or `F` `V` or `H` `N`
 frame search in stroke units | `←` `→` or `Z` `X` or `.` `,`| Navigation by frame | Press `Shift` while pressing the item key on the left
-Re-record from current image|`F4`|
-Super-undo|`F5` or `Ctrl+Z` or `Ctrl+`.`| Delete front replay data | `F6`
+Re-record from current image|`F1` or `F6`|
+Super-undo|`F2` or F7`| Delete front replay data | `F3` or `F8`
 
 ## Capture mode shortcuts
 Function | Shortcut | Function | Shortcut
