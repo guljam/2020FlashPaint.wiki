@@ -123,7 +123,7 @@ Adjust pen opacity
 
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) This Button that shows program information.
 - You can view the manual by language and there is a button to initialize the app.
-- The app is initialized even if you press `Shift` and close the window.
+
 
 ## Replay mode
 
