@@ -123,7 +123,6 @@ Super-undo|`F5` または `Ctrl+Z` または `Ctrl+.`|  データの前部分を
 
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 番組情報を示すボタンです。
 - 言語別にマニュアルを見られ、アプリを初期化するボタンがあります。
-- Shiftキーを押した状態で窓を閉めてもアプリが初期化されます。
 
 ## ᅟReplayモード
 
