@@ -161,6 +161,24 @@
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
 
+# 라소툴 사용법
+- r, y 키를 누르고 또는 라소툴을 선택 후 원하는 영역을 그리면 메뉴가 나타납니다.
+- 메뉴가 나타난 상태에서 캔버스 부분을 클릭+드래그 하면 영역안의 이미지가 움직입니다.
+
+
+![lasso1](https://user-images.githubusercontent.com/15816034/174497385-bba2dfe8-84d4-4e84-9f82-d8618fd4c924.png) 클릭 드래그 하면 캔버스 전체를 움직입니다.
+
+![lasso2](https://user-images.githubusercontent.com/15816034/174497386-464e4c3a-53d4-4733-8943-b00e17bf02ac.png) 클릭 드래그 하면 캔버스를 회전하거나 확대/축소 합니다.
+
+![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) 선택된 영역을 좌우 반전합니다.
+
+![lasso4](https://user-images.githubusercontent.com/15816034/174497389-a055bff9-92ca-49d5-8d6d-83720849a452.png) 선택된 영역을 1픽셀씩 움직입니다.
+
+![lasso5](https://user-images.githubusercontent.com/15816034/174497390-f101fb73-5c53-40d7-a7a3-83da82139763.png) 선택된 영역을 복사합니다.
+
+![lasso6](https://user-images.githubusercontent.com/15816034/174497392-b4bdc991-5f08-43fc-b9e2-61a11d1cb5d3.png) 선텩된 영역을 회전하거나 확대/축소 합니다.
+
+
 # 참고 레이어 사용법
 - FOFO페인트는 그림을 그릴 수 있는 본 레이어가 하나있고, 참고 레이어는 본 레이어 아랫쪽에 위치합니다.
 - 말 그대로 참고만 할 수 있는 레이어로 깔끔하게 선을 따거나 할때 쓰이는 레이어입니다.
