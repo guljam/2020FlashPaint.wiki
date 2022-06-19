@@ -162,7 +162,7 @@
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
 
 # 라소툴 사용법
-- r, y 키를 누르고 또는 라소툴을 선택 후 원하는 영역을 그리면 메뉴가 나타납니다.
+- `R`, `Y` 키를 누르고 영역을 그리면 메뉴가 나타납니다.(또는 라소툴 버튼을 선택 후)
 - 메뉴가 나타난 상태에서 캔버스 부분을 클릭+드래그 하면 영역안의 이미지가 움직입니다.
 
 
@@ -176,7 +176,7 @@
 
 ![lasso5](https://user-images.githubusercontent.com/15816034/174497390-f101fb73-5c53-40d7-a7a3-83da82139763.png) 선택된 영역을 복사합니다.
 
-![lasso6](https://user-images.githubusercontent.com/15816034/174497392-b4bdc991-5f08-43fc-b9e2-61a11d1cb5d3.png) 선텩된 영역을 회전하거나 확대/축소 합니다.
+![lasso6](https://user-images.githubusercontent.com/15816034/174497392-b4bdc991-5f08-43fc-b9e2-61a11d1cb5d3.png) 선택된 영역을 회전하거나 확대/축소 합니다.
 
 
 # 참고 레이어 사용법
