@@ -204,4 +204,6 @@ Adjust pen opacity
 
 
 # Adjust canvas size
-You can adjust the size by pressing the small dot button at the center of each edge of the image.
+![resize](https://user-images.githubusercontent.com/15816034/174497910-d9e56c14-b6bf-4ec9-ab73-aa99d8cb3eec.png)
+
+Click and drag the button around the canvas to adjust.
