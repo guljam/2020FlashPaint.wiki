@@ -164,7 +164,7 @@ Adjust pen opacity
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) Transparent background ON/OFF.
 
 # How to use Lasso tool 
-- Press hold `R` `Y` (or select the Lasso tool button) and draw the desired area on canvas. 
+- select the Lasso tool button (or Press hold `R` `Y`) and draw the desired area on canvas. 
 - With the menu displayed, click + drag the canvas to move the image in the area.
 
 ![lasso1](https://user-images.githubusercontent.com/15816034/174497385-bba2dfe8-84d4-4e84-9f82-d8618fd4c924.png) Click and drag to move the canvas.
