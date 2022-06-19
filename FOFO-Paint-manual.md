@@ -27,7 +27,7 @@ The green area is right-handed, and the blue area is left-handed. By default, pr
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
 Draw mode | `1` or `7`| Replay mode | `2` or `8`
-Capture mode | `Ctrl+D`
+Capture mode | `Ctrl+C`
 Save file | `Ctrl+S` | Save file as | `Ctrl+Shift+S`
 Load file | `Ctrl+O` | Load file from clipboard | `Ctrl+V`
 Paste image to refernce layer | `Ctrl+Shift+O` | Paste clipboard image to reference layer | `Ctrl+Shift+V`
