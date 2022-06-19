@@ -163,6 +163,22 @@ Adjust pen opacity
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) Transparent background ON/OFF.
 
+# How to use Lasso tool 
+- Press `R` `Y` to draw the desired area to display the menu (or select the Lasso tool button).
+- With the menu displayed, click + drag the canvas to move the image in the area.
+
+![lasso1](https://user-images.githubusercontent.com/15816034/174497385-bba2dfe8-84d4-4e84-9f82-d8618fd4c924.png) Click and drag to move the canvas.
+
+![lasso2](https://user-images.githubusercontent.com/15816034/174497386-464e4c3a-53d4-4733-8943-b00e17bf02ac.png) Click and drag to rotate or zoom in or out of the canvas.
+
+![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) Flip horizontal the selected area
+
+![lasso4](https://user-images.githubusercontent.com/15816034/174497389-a055bff9-92ca-49d5-8d6d-83720849a452.png) Move the selected area by 1 pixel.
+
+![lasso5](https://user-images.githubusercontent.com/15816034/174497390-f101fb73-5c53-40d7-a7a3-83da82139763.png) Copies the selected area.
+
+![lasso6](https://user-images.githubusercontent.com/15816034/174497392-b4bdc991-5f08-43fc-b9e2-61a11d1cb5d3.png) Rotate or zoom in or out of the selected area.
+
 # Reference layer
 - The FOFO paint has one main layer for drawing, and the reference layer is located below the main layer.
 - It's literally a layer that you can only refer to and it's used to draw lines neatly.
