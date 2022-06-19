@@ -204,4 +204,6 @@
 
 
 # 캔버스 크기 조절
-이미지의 각 가장자리 중심에 작은 점 버튼을 누른후 크기를 조절하시면 됩니다.
+![resize](https://user-images.githubusercontent.com/15816034/174497910-d9e56c14-b6bf-4ec9-ab73-aa99d8cb3eec.png)
+
+캔버스 주변의 버튼을 클릭+드래그하면 조절이 됩니다.
