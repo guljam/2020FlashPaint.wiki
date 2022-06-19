@@ -162,6 +162,23 @@ Super-undo|`F2` または `F7`|  データの前部分を消す |`F3` または 
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 背景色を透明にするボタンです。
 
+# ラソツールの使い方
+- r、yキーを押して好きな領域を描くとメニューが表示されます。（またはラソツールボタンを選択してから）
+- メニューが表示された状態でキャンバス部分をクリック+ドラッグすると領域内の画像が動きます。
+
+![lasso1](https://user-images.githubusercontent.com/15816034/174497385-bba2dfe8-84d4-4e84-9f82-d8618fd4c924.png) クリックドラッグするとキャンバス全体を動かします。
+
+![lasso2](https://user-images.githubusercontent.com/15816034/174497386-464e4c3a-53d4-4733-8943-b00e17bf02ac.png) クリックドラッグするとキャンバスを回転したり拡大/縮小します。
+
+![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) 選択された領域を左右反転します。
+
+![lasso4](https://user-images.githubusercontent.com/15816034/174497389-a055bff9-92ca-49d5-8d6d-83720849a452.png) 選択された領域を1ピクセルずつ動きます。
+
+![lasso5](https://user-images.githubusercontent.com/15816034/174497390-f101fb73-5c53-40d7-a7a3-83da82139763.png) 選択された領域をコピーします。
+
+![lasso6](https://user-images.githubusercontent.com/15816034/174497392-b4bdc991-5f08-43fc-b9e2-61a11d1cb5d3.png) 選択された領域を回転したり拡大/縮小します。
+
+
 # 参考レイヤーの使い方
 - FOFOペイントは絵を描くことのできる本レイヤーが一つあって、参考レイヤーは、本レイヤー下側に位置します。
 - 言葉そのまま参考にできるレイヤーにより、きれいに線を取ったりしときに使われたレイヤです。
