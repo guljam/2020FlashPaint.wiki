@@ -11,7 +11,7 @@ Place your cursor on the canvas and right-click to display the Tools menu.
 
 Move the cursor to the tool icon you want to select and release the right mouse button to select it.
 
-To move the canvas, click any tool icon on the second and third lines, and then move the mouse. (Left+Right Clicked)
+To move the canvas, right-click and drag the outer part of the toolbox or the part except for the dark part of the toolbox. (Left+Right-click of the mouse)
 
 The zoom tool, rotation tool, and image movement tool do not move the canvas and use tool-specific functions. (Click and drag)
 
