@@ -203,7 +203,10 @@ Adjust pen opacity
 - When a new image is copied to the reference layer, transparency is readjusted to 50%.
 
 
-# Adjust canvas size
-![resize](https://user-images.githubusercontent.com/15816034/174497910-d9e56c14-b6bf-4ec9-ab73-aa99d8cb3eec.png)
+#Adjust canvas size
 
-Click and drag the button around the canvas to adjust.
+- Hold down the `Ctrl` key or the mouse right click for a second to see a border around the canvas.
+
+- Then click and drag the desired border to adjust the canvas to the desired size. No diagonal adjustment, only horizontal or vertical adjustments are possible.
+
+- Release the `Ctrl` key or right-click to end the canvas sizing.
