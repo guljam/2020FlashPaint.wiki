@@ -103,6 +103,7 @@ Super-undo|`F2` または `F7`|  データの前部分を消す |`F3` または 
 新しい経路と名前で保存したい場合は、保存ボタンを右クリックするか、ショートカットキー「Ctrl+Shift+S」を押してください。
 - *.pngファイルと*.2020ファイル、2つを保存します。 2020拡張子のファイルはイメージとリプレイデータを含んでいます。 続いて描く場合*。2020ファイルを読み込むことをお勧めします。
 - 画像サイズとリプレイファイルが大きい場合、保存時間が長くかかることがあります。 保存する過程では、一部のメニューが無効化され、アプリも終了できません。
+- Large image sizes and replay files can take longer to save. During the save process, some menus are disabled and unable to close the app.
 
 ![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) 読み込みボタンです。 *.2020ファイルと、*.png、*.gif、*.jpgファイルを読み込むことができます。
 - ファイルをドラッグ&ドロップでウィンドウにドラッグして読み込むこともできます。
