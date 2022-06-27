@@ -102,6 +102,7 @@ Adjust pen opacity
 ![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) This is the Save button.The path and name are asked only for the first save, and then automatically save.
 - Right-click the Save button or press the shortcut 'Ctrl+Shift+S' if you want to save it with a new path and name.
 - It makes *.png files and *.2020 files. The *.2020 file contains images and replay data. If you continue to draw we recommend that you load the *.2020 file
+- Large image sizes and replay files can take longer to save. During the save process, some buttons are disabled.
 
 ![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) This is the Load button. You can load *.2020 files and *.png, *.gif, *.jpg files.
 - You can also drag and drop files to load image.
