@@ -134,7 +134,7 @@
 ![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) 다시 녹화 하는 버튼입니다.
 - 새 파일을 만드는 것과 같은 기능이지만, 이 버튼을 누른 시점의 이미지부터 그린다는 것이 다릅니다.
 
-![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) 데이터 앞/뒤 지우기 버튼입니다.
+![rep3-1](https://user-images.githubusercontent.com/15816034/181043728-64851b97-a830-4b4c-9919-1a7f167ff661.png) 데이터 앞/뒤 지우기 버튼입니다.
 - 프레임 탐색막대에서 원하는 시점으로 이동한 후에 이 버튼을 2번 누르세요.
 - 이 버튼을 이용하여 원하는 리플레이 데이터만 남길 수 있습니다.
 - 지워진 데이터는 복원할 수 없으니 주의해서 사용하세요.
