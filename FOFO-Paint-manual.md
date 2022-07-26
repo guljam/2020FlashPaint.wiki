@@ -135,13 +135,11 @@ Adjust pen opacity
 ![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) This is the re-record button 
 - It's the same function as creating a new file, but drawing from the image you want
 
-![rep3](https://user-images.githubusercontent.com/15816034/172031163-88ad7c46-0061-4c63-800a-bff8d1cb29ed.png) Super-undo button. You can redraw after you undo it from a particular point.
-- Go to the desired point in the frame navigation bar and press this button twice. After clicking, the data after the selected point in time is completely deleted.
-- If you continue to undo in drawing mode, you will automatically enter super-undo mode. After that, select the desired point and press the OK button.
+![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) A button that delete the front/back part of the replay data.
 
-![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) This button that erases the front of the replay data.
-- This button is used to erase data at the beginning of a particular point in time. When used with the Super-undo function, you can edit the replay data as if you were cutting the front and back of a movie.
-- If executed, the erased data cannot be restored, so use it carefully.
+- Go to the point of time you want in the lame search bar and press this button twice.
+- You can edit the replay data with this buttons
+- deleted data cannot be restored.
 
 
 ![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) Zoom in/out canvas
