@@ -135,7 +135,7 @@ Adjust pen opacity
 ![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) This is the re-record button 
 - It's the same function as creating a new file, but drawing from the image you want
 
-![rep4](https://user-images.githubusercontent.com/15816034/172031164-06af6cf8-34d2-4d48-b116-b61c1c4d0cc9.png) A button that delete the front/back part of the replay data.
+![rep3-1](https://user-images.githubusercontent.com/15816034/181043728-64851b97-a830-4b4c-9919-1a7f167ff661.png) A button that delete the front/back part of the replay data.
 
 - Go to the point of time you want in the lame search bar and press this button twice.
 - You can edit the replay data with this buttons
