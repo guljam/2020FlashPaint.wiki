@@ -74,7 +74,7 @@
 선의 윤곽이 흐려집니다.
 
 ![penoption5](https://user-images.githubusercontent.com/15816034/172030490-55b2b640-4f5a-4b90-ad38-35f49cb818b4.png)
-캔버스 투명한 영역에 그림을 그립니다. 선화를 그리고 초반에 기본색을 칠할 때 유용합니다.
+2번 레이어에 그림을 그립니다.
 
 ![penoption6](https://user-images.githubusercontent.com/15816034/172030495-e72093bd-d5bb-48de-b1d7-fdb53da5cb8b.png)
 펜 투명도를 조절 합니다
