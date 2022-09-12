@@ -46,6 +46,7 @@ Zoom in/out canvas | `W` or `I` | Move canvas | `Space`
 Flip canvas horizontal| `A` or `L` | Rotate canvas | `S` or `K`
 Move canvas image | `E` or `Y`
 undo | `Z` or `.` | redo | `X` or `,`
+Quick Side-bar|`S`+`D` or `J`+`K`
 
 ## Replay mode shortcuts
 Function | Shortcut | Function | Shortcut
