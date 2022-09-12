@@ -74,7 +74,7 @@ Super-undo|`F2` または `F7`|  データの前部分を消す |`F3` または 
 線の輪郭がぼやけます。
 
 ![penoption5](https://user-images.githubusercontent.com/15816034/172030490-55b2b640-4f5a-4b90-ad38-35f49cb818b4.png)
-キャンバス透明な領域に絵を描きます。 線画を描いた後に基本色を塗る時に便利です。
+２番目のレイヤーに絵をかきます。
 
 ![penoption6](https://user-images.githubusercontent.com/15816034/172030495-e72093bd-d5bb-48de-b1d7-fdb53da5cb8b.png)
 ペンの透明度を調節します。
