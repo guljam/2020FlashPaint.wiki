@@ -74,7 +74,7 @@ It feels like a pixel line.
 Pen like air brush
 
 ![penoption5](https://user-images.githubusercontent.com/15816034/172030490-55b2b640-4f5a-4b90-ad38-35f49cb818b4.png)
-Draw in a transparent area of the canvas. It's useful when you're drawing a line and you're painting a basic color in the beginning.
+Draw on sub layer(no.2 layer)
 
 ![penoption6](https://user-images.githubusercontent.com/15816034/172030495-e72093bd-d5bb-48de-b1d7-fdb53da5cb8b.png)
 Adjust pen opacity
