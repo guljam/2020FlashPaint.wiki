@@ -125,6 +125,11 @@
 
 ![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) 인터페이스의 색깔을 바꾸는 버튼입니다.
 
+![layeroption1](https://user-images.githubusercontent.com/15816034/192190615-e197233b-cb9b-4d9f-b9fe-357014c6b05a.png) 레이어 옵션 버튼입니다.
+
+- ![layerswapmerge](https://user-images.githubusercontent.com/15816034/192190620-5f0c2131-8820-4b9d-bc63-0bc9579a91e7.png) 레이어 옵션을 선택하면 나타나는 버튼입니다. 레이어 위치 바꾸기와, 이미지 병합이 있습니다. 이미지 병합은 레이어 1에 병합됩니다.
+
+
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
 - 언어별로 메뉴얼을 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
 
