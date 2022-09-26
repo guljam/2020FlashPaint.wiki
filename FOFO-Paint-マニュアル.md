@@ -130,7 +130,7 @@ Super-undo|`F2` または `F7`|  データの前部分を消す |`F3` または 
 - ![layerswapmerge](https://user-images.githubusercontent.com/15816034/192190620-5f0c2131-8820-4b9d-bc63-0bc9579a91e7.png) レイヤーオプションを選択すると表示されるボタンです。レイヤー位置を変えるボタンと、レイヤー併合ボタンがあります。レイヤー位置変更するボタンは、各レイヤーのイメージがお互いに変わります。レイヤー併合は、イメージが併合され、上位レイヤーに移動します。
 
 
-![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 番組情報を示すボタンです。
+![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) アプリの情報を示すボタンです。
 - 言語別にマニュアルを見られ、アプリを初期化するボタンがあります。
 
 ## ᅟReplayモード
