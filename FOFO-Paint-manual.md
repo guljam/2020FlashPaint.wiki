@@ -100,7 +100,7 @@ Adjust pen opacity
 
 ![top2](https://user-images.githubusercontent.com/15816034/172030683-7ccb08e5-1db5-49c4-9631-c1c4d21fff26.png) Button to change to capture mode.
 
-![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) This is the Save button.The path and name are asked only for the first save, and then automatically save.
+![top3](https://user-images.githubusercontent.com/15816034/172030684-fa7e8eff-43a8-4644-ba35-24b4e4b5d90e.png) This is the Save button.The path and name are asked only for the first save. The next time you click it, it is saved with the path and name you specified.
 - Right-click the Save button or press the shortcut 'Ctrl+Shift+S' if you want to save it with a new path and name.
 - It makes *.png files and *.2020 files. The *.2020 file contains images and replay data. If you continue to draw we recommend that you load the *.2020 file
 - Large image sizes and replay files can take longer to save. During the save process, some buttons are disabled.
@@ -143,8 +143,14 @@ Adjust pen opacity
 
 ![rep3-1](https://user-images.githubusercontent.com/15816034/181043728-64851b97-a830-4b4c-9919-1a7f167ff661.png) A button that delete the front/back part of the replay data.
 
+Move to the desired point in time on the frame navigation bar and press this button twice.
+Use this button to leave only the replay data you want.
+Data backlogging functions like undo. When enabled, the picture you are drawing in drawing mode returns to the point where the replay is being drawn.
+You can't restore the erased data, so use it carefully.
+
 - Go to the point of time you want in the lame search bar and press this button twice.
-- You can edit the replay data with this buttons
+- You can edit the replay data with this buttons. Use this button to be careful because it also affects the picture you are drawing in the drawing mode.
+- delete back data button functions same as undo.If used, the picture you are drawing in drawing mode returns to the point where the replay is being drawn.
 - deleted data cannot be restored.
 
 
