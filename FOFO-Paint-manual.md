@@ -147,8 +147,7 @@ Adjust pen opacity
 
 Move to the desired point in time on the frame navigation bar and press this button twice.
 Use this button to leave only the replay data you want.
-'Delete back data' functions same as undo. When used, the picture you are drawing in drawing mode returns to the point where the replay is being drawn.
-You can't restore the erased data, so use it carefully.
+You should be careful because the replay data operation also affects the picture you draw in draw mode.
 
 - Go to the point of time you want in the lame search bar and press this button twice.
 - You can edit the replay data with this buttons. Use this button to be careful because it also affects the picture you are drawing in the drawing mode.
