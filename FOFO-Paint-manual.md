@@ -126,9 +126,11 @@ Adjust pen opacity
 ![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) This button that changes the color of the interface.
 
 
-![layeroption1](https://user-images.githubusercontent.com/15816034/192190615-e197233b-cb9b-4d9f-b9fe-357014c6b05a.png) Layer options button
+![layer0](https://user-images.githubusercontent.com/15816034/192659518-e2c86667-8764-43da-8a9b-649db3a74e61.png)  Layer options button
 
-- ![layerswapmerge](https://user-images.githubusercontent.com/15816034/192190620-5f0c2131-8820-4b9d-bc63-0bc9579a91e7.png) This is the button that appears when you select a layer options. There is Layer swap and layer merge button. layer merge is merged into to upper layer(called layer1).
+- ![layer1](https://user-images.githubusercontent.com/15816034/192659524-a3247764-f0b3-4e03-8c52-bf31686a3202.png) This is the button that appears when you select a layer options. There is Layer swap and layer merge button. layer merge is merged into to upper layer(called layer1).
+
+- ![layer2](https://user-images.githubusercontent.com/15816034/192659525-0f2be66d-6c76-42c1-b33a-bc3738fdfa69.png) This is the layer display button. Click to hide or see the layer. You cannot draw pictures on hidden layers.
 
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) This Button that shows program information.
 - You can view the manual by language and there is a button to initialize the app.
