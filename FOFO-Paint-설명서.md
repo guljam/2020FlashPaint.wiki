@@ -126,7 +126,9 @@
 ![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) 인터페이스의 색깔을 바꾸는 버튼입니다.
 
 ![layer0](https://user-images.githubusercontent.com/15816034/192659518-e2c86667-8764-43da-8a9b-649db3a74e61.png) 레이어 옵션 버튼입니다.
+
 - ![layer1](https://user-images.githubusercontent.com/15816034/192659524-a3247764-f0b3-4e03-8c52-bf31686a3202.png) 레이어 옵션을 선택하면 나타나는 버튼입니다. 레이어 위치 바꾸기와, 레이어 병합이 있습니다. 레이어 위치 바꾸기는 각 레이어의 이미지가 서로 바뀝니다. 레이어 병합은 이미지가 합쳐진 다음 상위 레이어에 병합됩니다.
+
 - ![layer2](https://user-images.githubusercontent.com/15816034/192659525-0f2be66d-6c76-42c1-b33a-bc3738fdfa69.png) 레이어 표시 버튼입니다. 클릭 하면 레이어가 숨겨지거나 보입니다. 숨겨진 레이어에는 그림을 그릴 수 없습니다.
 
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
@@ -165,7 +167,7 @@
 ![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) 전체 이미지를 저장하는 버튼입니다.
 - 캡쳐 모드에서 이미지에 클릭+드래그로 영역을 지정하여 저장할 수도 있습니다.
 
-![capclip](https://user-images.githubusercontent.com/15816034/192659795-1ddcd674-aa1d-4814-809d-8d75104d74bd.png) 전체 또는 선택된 영역을 클립보드로 복사합니다. 한번 클릭하면 중복 복사를 방지 하기 위해서 비활성화 되며, 영역을 새로 선택하거나 이미지가 회전/반전 등이 된경우 활성화 됩니다.
+![capclip](https://user-images.githubusercontent.com/15816034/192659795-1ddcd674-aa1d-4814-809d-8d75104d74bd.png) 전체 또는 선택된 영역을 클립보드로 복사합니다. 클릭하면 중복 복사를 방지 하기 위해서 버튼이 비활성화 되며, 영역을 새로 선택하거나 이미지가 회전/반전 등이 된 경우 다시 활성화 됩니다.
 
 ![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) 이미지를 회전하는 버튼입니다.
 
