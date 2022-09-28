@@ -167,10 +167,16 @@ You can't restore the erased data, so use it carefully.
 - Not active if playback time is short.
 
 ## Capture mode
+When you turn on capture mode and click canvas with no area selected, the entire image is saved.
+Click and drag on the canvas to specify an area, and then click on the canvas to save the image only for the selected area.
+Right-click the canvas to release the selection.
+
 ![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) Exit capture mode.
 
 ![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) Save the full image.
 - In capture mode, you can also save images by specifying areas with click+drag.
+
+![capclip](https://user-images.githubusercontent.com/15816034/192659795-1ddcd674-aa1d-4814-809d-8d75104d74bd.png) Copy the entire or selected area to the clipboard. Once used, the button is disabled to prevent duplicate copies. If a new area is selected or the image is rotated/inverted, it will be reactivated.
 
 ![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) Rotate image
 
