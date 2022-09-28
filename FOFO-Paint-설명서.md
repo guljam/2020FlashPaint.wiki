@@ -125,10 +125,9 @@
 
 ![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) 인터페이스의 색깔을 바꾸는 버튼입니다.
 
-![layeroption1](https://user-images.githubusercontent.com/15816034/192190615-e197233b-cb9b-4d9f-b9fe-357014c6b05a.png) 레이어 옵션 버튼입니다.
-
-- ![layerswapmerge](https://user-images.githubusercontent.com/15816034/192190620-5f0c2131-8820-4b9d-bc63-0bc9579a91e7.png) 레이어 옵션을 선택하면 나타나는 버튼입니다. 레이어 위치 바꾸기와, 레이어 병합이 있습니다. 레이어 위치 바꾸기는 각 레이어의 이미지가 서로 바뀝니다. 레이어 병합은 이미지가 합쳐진 다음 상위 레이어에 병합됩니다.
-
+![layer0](https://user-images.githubusercontent.com/15816034/192659518-e2c86667-8764-43da-8a9b-649db3a74e61.png) 레이어 옵션 버튼입니다.
+- ![layer1](https://user-images.githubusercontent.com/15816034/192659524-a3247764-f0b3-4e03-8c52-bf31686a3202.png) 레이어 옵션을 선택하면 나타나는 버튼입니다. 레이어 위치 바꾸기와, 레이어 병합이 있습니다. 레이어 위치 바꾸기는 각 레이어의 이미지가 서로 바뀝니다. 레이어 병합은 이미지가 합쳐진 다음 상위 레이어에 병합됩니다.
+- ![layer2](https://user-images.githubusercontent.com/15816034/192659525-0f2be66d-6c76-42c1-b33a-bc3738fdfa69.png) 레이어 표시 버튼입니다. 클릭 하면 레이어가 숨겨지거나 보입니다. 숨겨진 레이어에는 그림을 그릴 수 없습니다.
 
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
 - 언어별로 메뉴얼을 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
