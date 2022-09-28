@@ -156,10 +156,13 @@
 - 재생시간이 짧은 경우에는 활성화되지 않습니다.
 
 ## 캡쳐 모드
+
 ![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) 캡쳐모드를 종료하는 버튼입니다.
 
 ![cap2](https://user-images.githubusercontent.com/15816034/172031637-c89edf44-6af9-4db8-8483-76dfa43a1ab9.png) 전체 이미지를 저장하는 버튼입니다.
 - 캡쳐 모드에서 이미지에 클릭+드래그로 영역을 지정하여 저장할 수도 있습니다.
+
+![capclip](https://user-images.githubusercontent.com/15816034/192659795-1ddcd674-aa1d-4814-809d-8d75104d74bd.png) 전체 또는 선택된 영역을 클립보드로 복사합니다. 한번 클릭하면 중복 복사를 방지 하기 위해서 비활성화 되며, 영역을 새로 선택하거나 이미지가 회전/반전 등이 된경우 활성화 됩니다.
 
 ![cap3](https://user-images.githubusercontent.com/15816034/172031638-48288a0b-c7d9-431f-817d-fbf3802b1794.png) 이미지를 회전하는 버튼입니다.
 
