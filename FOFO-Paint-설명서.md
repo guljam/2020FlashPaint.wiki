@@ -184,7 +184,7 @@
 
 ![lasso1](https://user-images.githubusercontent.com/15816034/174497385-bba2dfe8-84d4-4e84-9f82-d8618fd4c924.png) 클릭 드래그 하면 캔버스 전체를 움직입니다.
 
-![lassotrace](https://user-images.githubusercontent.com/15816034/193026133-b5f0cd8c-99da-4222-b698-afa908afbba1.png) 선택한 영역의 이미지를 참고 레이어로 이동 시킵니다.
+![lassotrace](https://user-images.githubusercontent.com/15816034/193026133-b5f0cd8c-99da-4222-b698-afa908afbba1.png) 선택한 영역의 이미지를 참고 레이어로 이동 시킵니다. 참고 레이어에 이미지가 그려져 있을경우 그 위에 그려집니다.
 
 ![lasso2](https://user-images.githubusercontent.com/15816034/174497386-464e4c3a-53d4-4733-8943-b00e17bf02ac.png) 클릭 드래그 하면 캔버스를 회전하거나 확대/축소 합니다.
 
