@@ -5,7 +5,7 @@ If you using non-wacom tablet. I'm not sure it is working correctly.
 Setting the "right mouse key" on the tablet pen button makes tool selection easier
 
 # Tool selection
-![tools](https://user-images.githubusercontent.com/15816034/172022808-35f93d5a-dc44-4533-8a57-fc6b010e4712.png)
+![newtool2](https://user-images.githubusercontent.com/15816034/193027299-7c0a4c8b-76fc-4843-b01a-cf323483f8cc.png)
 
 Place your cursor on the canvas and right-click to display the Tools menu.
 
@@ -16,6 +16,8 @@ To move the canvas, click+drag the bright part of the toolbox. (Left+Right-click
 The zoom tool, rotation tool, and image movement tool do not move the canvas and use tool-specific functions. (Click and drag)
 
 To use the fill-pen, select the tool and draw the area you want on the canvas. You can draw polygons by simply clicking. Only three icons are enabled in the left (or right) tool menu of the window.Press the undo button to return the area you drew. Right-click to complete the fill pen.
+
+Quick side bar moves to the current mouse cursor. Right-click or click outside the sidebar to return to its original position.
 
 The alphabet in parentheses is (right-handed shortcut, left-handed shortcut)
 
@@ -189,6 +191,8 @@ Right-click the canvas to release the selection.
 
 ![lasso1](https://user-images.githubusercontent.com/15816034/174497385-bba2dfe8-84d4-4e84-9f82-d8618fd4c924.png) Click and drag to move the canvas.
 
+![lassotrace](https://user-images.githubusercontent.com/15816034/193026133-b5f0cd8c-99da-4222-b698-afa908afbba1.png) Tranfer the image of the selected area to the reference layer. If an image is already drawn on the reference layer, it continues to be drawn on it.
+
 ![lasso2](https://user-images.githubusercontent.com/15816034/174497386-464e4c3a-53d4-4733-8943-b00e17bf02ac.png) Click and drag to rotate or zoom in or out of the canvas.
 
 ![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) Flip horizontal the selected area
@@ -205,10 +209,12 @@ Right-click the canvas to release the selection.
 - Select Reference layer from the Tools menu to display a window.
 
 ![ref1](https://user-images.githubusercontent.com/15816034/172031885-570f0c39-afdd-4893-a806-31cbfbc3d159.png) Button to transfer current image to the reference layer.
+- If an image is already drawn on the reference layer, it continues to be drawn on it.
 - Press the Undo button to restore the original image.
 - Draw a sketch on this layer, press this button to transfer image to the reference layer, and draw clean by referring to the image of the reference layer.
 
 ![ref2](https://user-images.githubusercontent.com/15816034/172031887-b4bcd7ca-7d65-40e1-95d1-ad2cb350d339.png) This is a button that loads another image into reference layer.
+- The image in the reference layer is erased and the imported image is newly drawn.
 - When you want to practice tracing, use this button to load the image.
 
 ![ref3](https://user-images.githubusercontent.com/15816034/172031888-515b753c-9d8b-4d6a-b03c-16891d27dde9.png) Button to copy images copied to the clipboard to the reference layer
