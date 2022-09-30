@@ -137,7 +137,8 @@ Adjust pen opacity
 
 ![newwindow](https://user-images.githubusercontent.com/15816034/193263209-f46148ca-29fd-455f-80c6-29ef02db7948.png) Displays a new window.
 - This is a window where you can see large canvas images.
-- Click and drag the canvas to move the window, and right-click to adjust the window size to fit the image.
+- Right-click to adjust the window size to fit the image.
+- With the window active, press esc key to close the window.
 
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) This Button that shows program information.
 - You can view the manual by language and there is a button to initialize the app.
