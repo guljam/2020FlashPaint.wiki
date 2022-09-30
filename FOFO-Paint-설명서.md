@@ -70,16 +70,16 @@
 ![penoption1](https://user-images.githubusercontent.com/15816034/172030469-9247dc93-544c-40dd-969b-83e155b53aae.png)
 펜 모양과 크기, 손 떨림 보정 강도를 조절합니다.
 
+![layerbutton1](https://user-images.githubusercontent.com/15816034/193265850-bf19ec76-2c72-4aa3-884a-ed9e003a21d8.png)
+클릭 할 때마다 1번과 2번 레이어가 번갈아 선택됩니다.
+
 ![penoption3](https://user-images.githubusercontent.com/15816034/172030482-c152ee3f-711a-4529-a93b-fd19ba2289a4.png)
 선의 느낌이 날카로워 집니다.
 
 ![penoption4](https://user-images.githubusercontent.com/15816034/172030486-0e6b2f5f-f2f8-4138-8566-b1ae9fbf72e4.png)
 선의 윤곽이 흐려집니다.
 
-![penoption5](https://user-images.githubusercontent.com/15816034/172030490-55b2b640-4f5a-4b90-ad38-35f49cb818b4.png)
-2번 레이어에 그림을 그립니다.
-
-![penoption6](https://user-images.githubusercontent.com/15816034/172030495-e72093bd-d5bb-48de-b1d7-fdb53da5cb8b.png)
+![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
 펜 투명도를 조절 합니다
 
 # 색 선택기
