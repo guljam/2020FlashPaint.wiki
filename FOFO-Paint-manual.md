@@ -132,7 +132,9 @@ Adjust pen opacity
 
 - ![layer1](https://user-images.githubusercontent.com/15816034/192659524-a3247764-f0b3-4e03-8c52-bf31686a3202.png) This is the button that appears when you select a layer options. There is Layer swap and layer merge button. layer merge is merged into to upper layer(called layer1).
 
-- ![layer2](https://user-images.githubusercontent.com/15816034/192659525-0f2be66d-6c76-42c1-b33a-bc3738fdfa69.png) This is the layer display button. Click to hide or see the layer. You cannot draw pictures on hidden layers.
+- ![layer2](https://user-images.githubusercontent.com/15816034/192659525-0f2be66d-6c76-42c1-b33a-bc3738fdfa69.png) This is the layer display button. 
+- Click to hide or view the layer. You cannot draw on invisible layers.
+- Make certain layers invisible in the Image move tool, Lasso tool, Eye-dropper, Reference Layer, Capture Mode, etc., and then the next operation will affect only the visible layers.
 
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) This Button that shows program information.
 - You can view the manual by language and there is a button to initialize the app.
