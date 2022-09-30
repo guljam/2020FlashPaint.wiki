@@ -133,7 +133,7 @@ Adjust pen opacity
 - ![layer1](https://user-images.githubusercontent.com/15816034/192659524-a3247764-f0b3-4e03-8c52-bf31686a3202.png) This is the button that appears when you select a layer options. There is Layer swap and layer merge button. layer merge is merged into to upper layer(called layer1).
 
 - ![layer2](https://user-images.githubusercontent.com/15816034/192659525-0f2be66d-6c76-42c1-b33a-bc3738fdfa69.png) This is the layer display button.　Click to hide or view the layer. You cannot draw on invisible layers.
-- Make certain layers invisible in the Image move tool, Lasso tool, Eye-dropper, Reference Layer, Capture Mode, etc., and then the next operation will affect only the visible layers.
+- Make certain layers invisible in the Image move tool, Lasso tool, Eye-dropper, Reference Layer, Capture Mode, and then the next operation will affect only the visible layers.
 
 ![newwindow](https://user-images.githubusercontent.com/15816034/193263209-f46148ca-29fd-455f-80c6-29ef02db7948.png) Displays a new window.
 - This is a window where you can see large canvas images.
