@@ -79,9 +79,6 @@ It feels like a pixel line.
 ![penoption4](https://user-images.githubusercontent.com/15816034/172030486-0e6b2f5f-f2f8-4138-8566-b1ae9fbf72e4.png)
 Pen like air brush
 
-![penoption5](https://user-images.githubusercontent.com/15816034/172030490-55b2b640-4f5a-4b90-ad38-35f49cb818b4.png)
-Draw on sub layer(no.2 layer)
-
 ![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
 Adjust pen opacity
 
