@@ -70,6 +70,9 @@ Background color ON/OFF|`D` or `J`
 ![penoption1](https://user-images.githubusercontent.com/15816034/172030469-9247dc93-544c-40dd-969b-83e155b53aae.png)
 Adjust pen shape, size, and pen smoothing
 
+![layerbutton1](https://user-images.githubusercontent.com/15816034/193265850-bf19ec76-2c72-4aa3-884a-ed9e003a21d8.png)
+Each time you click, layers 1 and 2 are alternately selected.
+
 ![penoption3](https://user-images.githubusercontent.com/15816034/172030482-c152ee3f-711a-4529-a93b-fd19ba2289a4.png)
 It feels like a pixel line.
 
@@ -79,7 +82,7 @@ Pen like air brush
 ![penoption5](https://user-images.githubusercontent.com/15816034/172030490-55b2b640-4f5a-4b90-ad38-35f49cb818b4.png)
 Draw on sub layer(no.2 layer)
 
-![penoption6](https://user-images.githubusercontent.com/15816034/172030495-e72093bd-d5bb-48de-b1d7-fdb53da5cb8b.png)
+![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
 Adjust pen opacity
 
 # Color picker
