@@ -148,8 +148,8 @@ Adjust pen opacity
 
 ![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) This button captures the image currently being drawn.
 
-![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) This is the re-record button 
-- It's the same function as creating a new file, but drawing from the image you want
+![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) Create a new file with the currently drawn image first.
+- Once a new file is created, the existing image and replay data will delete completely, so save the data before using it.
 
 ![rep3-1](https://user-images.githubusercontent.com/15816034/181043728-64851b97-a830-4b4c-9919-1a7f167ff661.png) A button that delete the front/back part of the replay data.
 
