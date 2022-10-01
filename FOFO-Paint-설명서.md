@@ -146,8 +146,8 @@
 
 ![rep1](https://user-images.githubusercontent.com/15816034/172031161-5004d7bf-8fde-4084-be14-53f83cbeb5ef.png) 현재 그려지고 있는 이미지를 캡쳐 하는 버튼 입니다.
 
-![rep2](https://user-images.githubusercontent.com/15816034/172031162-8b1b0a34-ffef-4eb5-b478-dd9bf8ab23b2.png) 다시 녹화 하는 버튼입니다.
-- 새 파일을 만드는 것과 같은 기능이지만, 이 버튼을 누른 시점의 이미지부터 그린다는 것이 다릅니다.
+![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) 현재 그려지고 있는 이미지를 처음으로 하여 새 파일을 만듭니다.
+- 새 파일이 만들어지면 기존 이미지와 리플레이 데이터가 완전히 사라지게 되니 사용하기 전에 데이터를 저장하세요.
 
 ![rep3-1](https://user-images.githubusercontent.com/15816034/181043728-64851b97-a830-4b4c-9919-1a7f167ff661.png) 데이터 앞/뒤 지우기 버튼입니다.
 - 프레임 탐색막대에서 원하는 시점으로 이동한 후에 이 버튼을 2번 누르세요.
