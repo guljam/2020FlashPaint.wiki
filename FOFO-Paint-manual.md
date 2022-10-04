@@ -137,7 +137,7 @@ Adjust pen opacity
 - Make certain layers invisible in the Image move tool, Lasso tool, Eye-dropper, Reference Layer, Capture Mode, and then the next operation will affect only the visible layers.
 
 ![newwindow](https://user-images.githubusercontent.com/15816034/193263209-f46148ca-29fd-455f-80c6-29ef02db7948.png) Displays a new window.
-- This is a window where you can see large canvas images.
+- This is a window where you can see canvas image.
 - Right-click to adjust the window size to fit the image.
 - With the window active, press esc key to close the window.
 
