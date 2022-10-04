@@ -30,7 +30,7 @@ The green area is right-handed, and the blue area is left-handed. By default, pr
 ## Default shortcuts
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-Draw / Replay mode | `F1`||
+Draw / Replay mode | `F1` or `f7`||
 Capture mode | `Ctrl+C`
 Save file | `Ctrl+S` | Save file as | `Ctrl+Shift+S`
 Load file | `Ctrl+O` | Load file from clipboard | `Ctrl+V`
