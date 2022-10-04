@@ -55,7 +55,7 @@ Quick Side-bar|`S`+`D` or `J`+`K`
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
 Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑``↓` or `F` `V` or `H` `N`
-Jump frame in stroke units | `←` `→` or `Z` `X` or `.` `,`| Jump 1 frame | Press `Shift` while pressing the item key on the left
+Jump frame by stroke units | `←` `→` or `Z` `X` or `.` `,`| Jump 1 frame | Press `Shift` while pressing the item key on the left
 Re-record from current image|`F2`|
 Super-undo|`F3`| Delete front replay data | `F4`
 
