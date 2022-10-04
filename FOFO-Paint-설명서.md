@@ -22,7 +22,7 @@
 
 
 # 단축키
-![keylayout3](https://user-images.githubusercontent.com/15816034/193724594-b040ddf0-0352-436d-81ea-41147b4418cb.png)
+![keylayout3](https://user-images.githubusercontent.com/15816034/193725213-3673af60-1230-41e4-b3db-426dcc5f8954.png)
 
 녹색 영역은 오른손잡이, 파란색 영역은 왼손잡이용 입니다. 기본적으로 키를 누르면 있으면 기능이 활성화되고, 떼면 꺼집니다.
 
