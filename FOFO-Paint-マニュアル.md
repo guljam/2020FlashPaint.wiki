@@ -22,7 +22,7 @@ Quick side barは、側面にあるサイドバーを現在のマウスカーソ
 
 # ショートカットキー
 
-![keylayout3](https://user-images.githubusercontent.com/15816034/193724594-b040ddf0-0352-436d-81ea-41147b4418cb.png)
+![keylayout3](https://user-images.githubusercontent.com/15816034/193725213-3673af60-1230-41e4-b3db-426dcc5f8954.png)
 
 緑色の領域は右利き、青色の領域は左利き用です。 基本的にキーを押すと機能が活性化し、外すと消えます。
 
