@@ -39,6 +39,7 @@ Paste image to refernce layer | `Ctrl+Shift+O` | Paste clipboard image to refere
 ## Draw mode 
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
+Select layer 1 | `1` or `9` | Select layer 2| `2` or `0`
 Erase | `D` or `J` | Lasso | `R` or `Y`
 Line | `Shift`         | Eye-droper |`C` or `M`
 Reference layer window | `T` | Fill pen | `Q` or `O` 
