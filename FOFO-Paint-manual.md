@@ -23,14 +23,14 @@ The alphabet in parentheses is (right-handed shortcut, left-handed shortcut)
 
 # shortcuts
 
-![shortcut](https://user-images.githubusercontent.com/15816034/172022894-7fbaa7c6-2976-4963-ba23-006ea3857118.png)
+![keylayout3](https://user-images.githubusercontent.com/15816034/193725213-3673af60-1230-41e4-b3db-426dcc5f8954.png)
 
 The green area is right-handed, and the blue area is left-handed. By default, press the key to enable the feature and turn it off when you release it.
 
 ## Default shortcuts
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-Draw mode | `1` or `7`| Replay mode | `2` or `8`
+Draw / Replay mode | `F1`||
 Capture mode | `Ctrl+C`
 Save file | `Ctrl+S` | Save file as | `Ctrl+Shift+S`
 Load file | `Ctrl+O` | Load file from clipboard | `Ctrl+V`
@@ -55,8 +55,8 @@ Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
 Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑``↓` or `F` `V` or `H` `N`
 frame search in stroke units | `←` `→` or `Z` `X` or `.` `,`| Navigation by frame | Press `Shift` while pressing the item key on the left
-Re-record from current image|`F1` or `F6`|
-Super-undo|`F2` or F7`| Delete front replay data | `F3` or `F8`
+Re-record from current image|`F2`|
+Super-undo|`F3`| Delete front replay data | `F4`
 
 ## Capture mode shortcuts
 Function | Shortcut | Function | Shortcut
