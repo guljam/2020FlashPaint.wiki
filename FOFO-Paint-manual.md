@@ -18,6 +18,7 @@ The zoom tool, rotation tool, and image movement tool do not move the canvas and
 To use the fill-pen, select the tool and draw the area you want on the canvas. You can draw polygons by simply clicking. Only three icons are enabled in the left (or right) tool menu of the window.Press the undo button to return the area you drew. Right-click to complete the fill pen.
 
 Quick side bar moves to the current mouse cursor. Right-click or click outside the sidebar to return to its original position.
+The shortcut keys are 'S+D' or 'J+K' and you can press 'D' or 'J' first and then combine the keys to display the eraser option.
 
 The alphabet in parentheses is (right-handed shortcut, left-handed shortcut)
 
