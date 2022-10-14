@@ -144,7 +144,7 @@ Adjust pen opacity
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) This Button that shows program information.
 - You can view the manual by language and there is a button to initialize the app.
 - When a new version is detected, it changes to an exclamation mark display. Depending on the update, the application may be initialized, so please save the data before updating.
-
+- If the update fails, please install the runtime to the latest version. https://airsdk.harman.com/runtime
 
 ## Replay mode
 
