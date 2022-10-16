@@ -54,7 +54,7 @@ Quick Side-bar|`S`+`D` or `J`+`K`
 ## Replay mode shortcuts
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑``↓` or `F` `V` or `H` `N`
+Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑` `↓` or `F` `V` or `H` `N`
 Jump frame by stroke units | `←` `→` or `Z` `X` or `.` `,`| Jump 1 frame | Press `Shift` while pressing the item key on the left
 New file with current image|`F2`|
 Delete front data|`F3`| Delete back data | `F4`
