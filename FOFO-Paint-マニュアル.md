@@ -160,7 +160,7 @@ Quick side-bar|`S`+`D` または `J`+`K`
 
 ![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) キャンバスを拡大/縮小するボタンです。マウス右クリックでズームをリセットできます。
 
-![repfit](https://user-images.githubusercontent.com/15816034/197422472-d615bceb-c6ca-4f45-9073-23eaadd74d27.png)キャンバスのサイズがアプリの窓より大きい場合、常にウィンドウのサイズに合わせます。 キャンバスの部分を右クリックしても動作します。 キャンバスズームを使用すると、機能がオフになります。
+![repfit](https://user-images.githubusercontent.com/15816034/197422680-0d6a2568-fb22-4f8b-a784-24a7b76984f7.png) キャンバスのサイズがアプリの窓より大きい場合、常にウィンドウのサイズに合わせます。 キャンバスの部分を右クリックしても動作します。 キャンバスズームを使用すると、機能がオフになります。
 
 ![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) キャンバスを回転するボタンです。クリックした後ドゥジュエウにドラッグしてください。
 
