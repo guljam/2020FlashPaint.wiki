@@ -165,8 +165,9 @@ You should be careful because the replay data operation also affects the picture
 - deleted data cannot be restored.
 
 
-![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) Zoom in/out canvas
+![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) Zoom in/out canvas. Right-click to reset zoom.
 
+![repfit](https://user-images.githubusercontent.com/15816034/197422680-0d6a2568-fb22-4f8b-a784-24a7b76984f7.png) If the canvas is larger than the app window size, always fit to the window size. Right-click on the canvas part also works. Using canvas zoom turns off the function.
 
 ![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) Rotates the canvas. Click and drag 
 
