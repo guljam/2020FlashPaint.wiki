@@ -245,3 +245,7 @@ Right-click the canvas to release the selection.
 - Then click and drag the desired border to adjust the canvas to the desired size. No diagonal adjustment, only horizontal or vertical adjustments are possible.
 
 - Release the `Ctrl` key or right-click to end the canvas sizing.
+
+- When adjusting the canvas size, Hold the mouse cursor over the grid line that appears at the canvas boundary
+
+- When you are resizing the canvas, you can resize the canvas with a specific ratio by placing the mouse cursor over the grid line that appears at the canvas boundary.
