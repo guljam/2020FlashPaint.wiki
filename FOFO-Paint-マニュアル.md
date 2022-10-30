@@ -240,3 +240,4 @@ Quick side-bar|`S`+`D` または `J`+`K`
 - `Ctrl`キーを離したり、マウスの右クリックを離したりすると、キャンバスのサイズ調整が終了します。
 
 - キャンバスサイズを調整するとき、キャンバス周りの格子線にカーソルを当てると、一定比率に合わせて調整できます。
+![snapresize](https://user-images.githubusercontent.com/15816034/198891449-27a86ac2-bc51-40e8-acdf-47e1ebe326cc.gif)
