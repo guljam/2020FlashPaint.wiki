@@ -241,7 +241,6 @@
 
 - 캔버스 크기를 조절할때 캔버스 경계 주변의 격자 선에 커서를 대면 일정 비율에 맞게 조정이 가능합니다.
 
-
-https://user-images.githubusercontent.com/15816034/198891412-9e6d4be1-c204-45ef-85bf-9c02e5f2af37.mp4
+![snapresize](https://user-images.githubusercontent.com/15816034/198891449-27a86ac2-bc51-40e8-acdf-47e1ebe326cc.gif)
 
 
