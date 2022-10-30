@@ -249,3 +249,4 @@ Right-click the canvas to release the selection.
 - When adjusting the canvas size, Hold the mouse cursor over the grid line that appears at the canvas boundary
 
 - When you are resizing the canvas, you can resize the canvas with a specific ratio by placing the mouse cursor over the grid line that appears at the canvas boundary.
+![snapresize](https://user-images.githubusercontent.com/15816034/198891449-27a86ac2-bc51-40e8-acdf-47e1ebe326cc.gif)
