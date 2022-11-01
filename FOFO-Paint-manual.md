@@ -159,7 +159,7 @@ Move to the desired point in time on the frame navigation bar and press this but
 Use this button to leave only the replay data you want.
 You should be careful because the replay data operation also affects the picture you draw in draw mode.
 
-- Go to the point of time you want in the lame search bar and press this button twice.
+- Go to the point of time you want in the frame search bar and press this button twice.
 - You can edit the replay data with this buttons. Use this button to be careful because it also affects the picture you are drawing in the drawing mode.
 - delete back data button functions same as undo.If used, the picture you are drawing in drawing mode returns to the point where the replay is being drawn.
 - deleted data cannot be restored.
