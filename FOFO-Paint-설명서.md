@@ -156,11 +156,11 @@
 - 데이터 뒤 지우기는 undo와 같은 기능을 합니다. 사용하면 그리기 모드에서 그리고 있는 그림이 리플레이가 그려지고 있는 시점으로 돌아갑니다.
 - 지워진 데이터는 복원할 수 없으니 주의해서 사용하세요.
 
-![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) 캔버스를 확대/축소하는 버튼입니다. 마우스 오른쪽 버튼늘 클릭하면 줌이 초기화 됩니다.
+![rep5](https://user-images.githubusercontent.com/15816034/172031166-a63af1b2-1472-45fe-970d-e3eeb239180c.png) 캔버스를 확대/축소하는 버튼입니다. 마우스 오른쪽 버튼을 클릭하면 줌이 초기화 됩니다.
 
 ![repfit](https://user-images.githubusercontent.com/15816034/197422680-0d6a2568-fb22-4f8b-a784-24a7b76984f7.png) 캔버스 크가 프로그램 창 크기보다 큰 경우 항상 창크기에 맞춥니다. 캔버스 부분을 오른쪽 클릭해도 작동합니다. 캔버스 줌을 사용하면 기능이 꺼집니다.
 
-![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) 캔버스를 회전하는 버튼입니다. 클릭한 후 드죄우로 드래그 하세요.
+![rep6](https://user-images.githubusercontent.com/15816034/172031167-42eb5419-d4c4-4585-9e67-f2ec0d9128de.png) 캔버스를 회전하는 버튼입니다. 클릭한 후 좌우로 드래그 하세요.
 
 ![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) 리플레이를 스트로크 단위로 이동하는 버튼입니다. 이 버튼을 오른쪽 클릭하거나, `Shift`키를 누른채로 클릭하면 1프레임 단위로 탐색할 수 있습니다.
 
