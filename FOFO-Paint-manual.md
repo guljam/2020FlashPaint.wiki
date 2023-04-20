@@ -71,14 +71,24 @@ Background color ON/OFF|`D` or `J`
 ![penoption1](https://user-images.githubusercontent.com/15816034/172030469-9247dc93-544c-40dd-969b-83e155b53aae.png)
 Adjust pen shape, size, and pen smoothing
 
-![layerbutton1](https://user-images.githubusercontent.com/15816034/193265850-bf19ec76-2c72-4aa3-884a-ed9e003a21d8.png)
-Each time you click, layers 1 and 2 are alternately selected.
+![layerfunc](https://user-images.githubusercontent.com/15816034/233364028-86793b20-593e-4902-a764-cc1fe170a49a.jpg)
+- This is a layer selection window. The left side arrow is the function of changing the image of layer 1 and layer 2.
+
+- Select an English word to select a layer. After selection, preview the image drawn on the selected layer.
+
+- The checked box in the rectangle will show or hide the layer. The move image tool and the laso tool basically modify both layer 1 and layer 2.
+However, if one layer is not visible, only the visible layer will be modified.
+
+- Right side arrow merge the layers
 
 ![penoption3](https://user-images.githubusercontent.com/15816034/172030482-c152ee3f-711a-4529-a93b-fd19ba2289a4.png)
 It feels like a pixel line.
 
 ![penoption4](https://user-images.githubusercontent.com/15816034/172030486-0e6b2f5f-f2f8-4138-8566-b1ae9fbf72e4.png)
 Pen like air brush
+
+![lagpen](https://user-images.githubusercontent.com/15816034/233364917-b0681c3e-2ce2-47f2-bc77-63a61ca659c5.png)
+When you draw a line, the response is slow. It simulate the sense of the old Pixiv chat network delay.
 
 ![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
 Adjust pen opacity
