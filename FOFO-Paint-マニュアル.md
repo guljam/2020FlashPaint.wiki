@@ -90,7 +90,7 @@ Quick side-bar|`S`+`D` または `J`+`K`
 
 
 ![lagpen](https://user-images.githubusercontent.com/15816034/233364917-b0681c3e-2ce2-47f2-bc77-63a61ca659c5.png)
-線を引くとき反応が遅くなります。昔のPixiv chatのネットワークの遅延による感覚を具現しました。
+線を引くとき反応が遅くなります。昔のPixiv chatの遅延による感覚を具現しました。
 
 
 ![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
