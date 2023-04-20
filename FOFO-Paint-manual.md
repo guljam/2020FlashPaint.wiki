@@ -87,7 +87,7 @@ It feels like a pixel line.
 ![penoption4](https://user-images.githubusercontent.com/15816034/172030486-0e6b2f5f-f2f8-4138-8566-b1ae9fbf72e4.png)
 Pen like air brush
 
-![lagpen](https://user-images.githubusercontent.com/15816034/233364917-b0681c3e-2ce2-47f2-bc77-63a61ca659c5.png)
+![laggy2](https://user-images.githubusercontent.com/15816034/233446295-dab2fa41-3d50-4503-a439-fcd2a1392b9d.png)
 When you draw a line, the response is slow.
 
 ![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
