@@ -72,14 +72,14 @@ Background color ON/OFF|`D` or `J`
 Adjust pen shape, size, and pen smoothing
 
 ![layerfunc](https://user-images.githubusercontent.com/15816034/233364028-86793b20-593e-4902-a764-cc1fe170a49a.jpg)
-- This is a layer selection window. The left side arrow is the function of changing the image of layer 1 and layer 2.
+- This is a layer selection box. The left side arrow is the function of swap the image of layer 1 and layer 2.
 
 - Select an English word to select a layer. After selection, preview the image drawn on the selected layer.
 
 - The checked box in the rectangle will show or hide the layer. The move image tool and the laso tool basically modify both layer 1 and layer 2.
 However, if one layer is not visible, only the visible layer will be modified.
 
-- Right side arrow merge the layers
+- The right side arrow is the function of merge the layers.
 
 ![penoption3](https://user-images.githubusercontent.com/15816034/172030482-c152ee3f-711a-4529-a93b-fd19ba2289a4.png)
 It feels like a pixel line.
