@@ -69,14 +69,22 @@
 ![penoption1](https://user-images.githubusercontent.com/15816034/172030469-9247dc93-544c-40dd-969b-83e155b53aae.png)
 펜 모양과 크기, 손 떨림 보정 강도를 조절합니다.
 
-![layerbutton1](https://user-images.githubusercontent.com/15816034/193265850-bf19ec76-2c72-4aa3-884a-ed9e003a21d8.png)
-클릭 할 때마다 1번과 2번 레이어가 번갈아 선택됩니다.
+![layerfunc](https://user-images.githubusercontent.com/15816034/233364028-86793b20-593e-4902-a764-cc1fe170a49a.jpg)
+- 레이어 선택 창입니다. 가장 왼쪽의 화살표는 레이어 1번과 2번의 이미지를 서로 바꾸는 기능입니다.
+
+- 체크표시된 사각형 박스는 레이어를 표시하거나 숨깁니다. 이미지 이동 툴(move image)과 라소 툴(lasso)은 기본적으로 레이어 1번과 2번양쪽 이미지를 수정합니다.
+하지만 한 쪽 레이어를 보이지 않게 한 후 조작하면 보이는 레이어만 수정 됩니다.
+
+- 중앙에 있는 화살표는 1번 레이어와 2번 레이어의 이미지를 합칩니다.
 
 ![penoption3](https://user-images.githubusercontent.com/15816034/172030482-c152ee3f-711a-4529-a93b-fd19ba2289a4.png)
 선의 느낌이 날카로워 집니다.
 
 ![penoption4](https://user-images.githubusercontent.com/15816034/172030486-0e6b2f5f-f2f8-4138-8566-b1ae9fbf72e4.png)
 선의 윤곽이 흐려집니다.
+
+![lagpen](https://user-images.githubusercontent.com/15816034/233364917-b0681c3e-2ce2-47f2-bc77-63a61ca659c5.png)
+선을 그을때 뒤늦게 따라옵니다. 과거 pixiv chat의 네트워크 지연에 의한 선느낌을 구현했습니다.
 
 ![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
 펜 투명도를 조절 합니다
