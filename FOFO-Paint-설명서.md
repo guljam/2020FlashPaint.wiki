@@ -86,7 +86,7 @@
 선의 윤곽이 흐려집니다.
 
 ![lagpen](https://user-images.githubusercontent.com/15816034/233364917-b0681c3e-2ce2-47f2-bc77-63a61ca659c5.png)
-선을 그을때 뒤늦게 따라옵니다. 과거 pixiv chat의 네트워크 지연에 의한 선느낌을 구현했습니다.
+선을 그을때 뒤늦게 따라옵니다. 과거 pixiv chat의 지연되는 선 느낌을 구현.
 
 ![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
 펜 투명도를 조절 합니다
