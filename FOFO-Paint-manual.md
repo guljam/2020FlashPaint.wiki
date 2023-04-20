@@ -88,7 +88,7 @@ It feels like a pixel line.
 Pen like air brush
 
 ![lagpen](https://user-images.githubusercontent.com/15816034/233364917-b0681c3e-2ce2-47f2-bc77-63a61ca659c5.png)
-When you draw a line, the response is slow. It simulate the sense of the old Pixiv chat network delay.
+When you draw a line, the response is slow. It simulate the sense of the old Pixiv chat delay.
 
 ![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
 Adjust pen opacity
