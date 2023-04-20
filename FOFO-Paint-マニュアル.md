@@ -71,14 +71,27 @@ Quick side-bar|`S`+`D` または `J`+`K`
 ![penoption1](https://user-images.githubusercontent.com/15816034/172030469-9247dc93-544c-40dd-969b-83e155b53aae.png)
 ペン形や大きさ、手ブレ補正強度を調節します。
 
-![layerbutton1](https://user-images.githubusercontent.com/15816034/193265850-bf19ec76-2c72-4aa3-884a-ed9e003a21d8.png)
-クリックするたびに1番と2番レイヤーが交互に選択されます。
+
+![layerfunc](https://user-images.githubusercontent.com/15816034/233364028-86793b20-593e-4902-a764-cc1fe170a49a.jpg)
+- レイヤー選択ウィンドウです。 一番左の矢印は、レイヤー 1 番と 2 番の画像を互いに変える機能です。
+
+- 英単語を選択すると、レイヤーが選択されます。 選択後は、選択されたレイヤーに描かれた画像をプレビューします。
+
+- チェック表示された四角形のボックスは、レイヤーを表示または非表示にします。 イメージ移動ツール(move image)とラソツール(lasso)は基本的にレイヤー1番と2番の両方のイメージを修正します。
+しかし、片方のレイヤーを見えないようにして操作すると、見えるレイヤーだけが修正されます。
+
+- 右にある矢印は、1 番レイヤーのイメージを2 番レイヤーに倂合します。
 
 ![penoption3](https://user-images.githubusercontent.com/15816034/172030482-c152ee3f-711a-4529-a93b-fd19ba2289a4.png)
 線の感じが鋭くなります。
 
 ![penoption4](https://user-images.githubusercontent.com/15816034/172030486-0e6b2f5f-f2f8-4138-8566-b1ae9fbf72e4.png)
 線の輪郭がぼやけます。
+
+
+![lagpen](https://user-images.githubusercontent.com/15816034/233364917-b0681c3e-2ce2-47f2-bc77-63a61ca659c5.png)
+線を引くとき反応が遅くなります。昔のPixiv chatのネットワークの遅延による感覚を具現しました。
+
 
 ![opabutton2](https://user-images.githubusercontent.com/15816034/193265927-55ffbbae-2465-4acf-9cbb-4035b78c4bb5.png)
 ペンの透明度を調節します。
