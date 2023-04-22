@@ -76,8 +76,8 @@ Adjust pen shape, size, and pen smoothing
 
 - Select an English word to select a layer. After selection, preview the image drawn on the selected layer.
 
-- The checked box in the rectangle will show or hide the layer. The move image tool and the laso tool basically modify both layer 1 and layer 2.
-However, if one layer is not visible, only the visible layer will be modified.
+- The check-box displays only the layers that you checked. The move image tool and the laso tool basically modify both layer 1 and layer 2.
+However, if other layer is not visible, only the visible layer will be modified.
 
 - The right side arrow is the function of merge the layers.
 
