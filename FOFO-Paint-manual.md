@@ -135,14 +135,6 @@ Adjust pen opacity
 
 ![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) This button that changes the color of the interface.
 
-
-![layer0](https://user-images.githubusercontent.com/15816034/192659518-e2c86667-8764-43da-8a9b-649db3a74e61.png)  Layer options button
-
-- ![layer1-1](https://user-images.githubusercontent.com/15816034/193727047-90df43b1-77b1-41c5-bb81-76fa9e6d4fe3.png) This is the button that appears when you select a layer options. There is Layer swap and layer merge button. layer merge is merged into to layer 2
-
-- ![layer2](https://user-images.githubusercontent.com/15816034/192659525-0f2be66d-6c76-42c1-b33a-bc3738fdfa69.png) This is the layer display button.　Click to hide or view the layer. You cannot draw on invisible layers.
-- Make certain layers invisible in the Image move tool, Lasso tool, Eye-dropper, Reference Layer, Capture Mode, and then the next operation will affect only the visible layers.
-
 ![newwindow](https://user-images.githubusercontent.com/15816034/193263209-f46148ca-29fd-455f-80c6-29ef02db7948.png) Displays a new window.
 - This is a window where you can see canvas image.
 - Right-click to adjust the window size to fit the image.
