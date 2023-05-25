@@ -253,13 +253,12 @@ Right-click the canvas to release the selection.
 
 # Set app window size scaling
 
-- When the window size scale is set to 125% or higher on a high-resolution monitor, set whether Popo Paint UI scale is 1:1 or not.
+- When the window size scale is set to 125% or higher on a high-resolution monitor, set whether FOFO Paint UI scale is 1:1 or not.
 
-- Locate the fofopaint.exe file. If you did a default installation, it's in the path C:\Program Files (x86)\fofoPaint.
+- Find the fofopaint.exe. If you did a default installation, it's in the path "C:\Program Files (x86)\fofoPaint"
 
 - Right-click fofopaint.exe and go to Properties. Click the Compatibility tab.
 
-- Click Change high DPI setting, if the DPI override tab at the bottom of the new window is active, the UI of the FOFO PAINT app will maintain 1:1 scaling and
-If unchecked, it is slightly enlarged according to the magnification of the window size.
+- Click Change high DPI setting, if the DPI override tab at the bottom of the new window is active, the UI of the FOFO PAINT app will maintain 1:1 scaling and If unchecked, it is slightly enlarged according to the magnification of the window size.
 
 - If the high DPI setting does not change, click "Change for all users" and click Change high DPI setting again to set it.
