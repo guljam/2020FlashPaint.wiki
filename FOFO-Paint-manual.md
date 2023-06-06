@@ -266,6 +266,6 @@ Right-click the canvas to release the selection.
 - If the high DPI setting does not change, click "Change for all users" and click Change high DPI setting again to set it.
 
 # Manually reset the app
-- For Windows operating system, go to < C:\Users\<username>\AppData\Roaming\fofoPaint\LocalStore > or < %appdata%\fofoPaint\LocalStore > path to find the file. After deleting all these files and launching the app, the app initializes.
+- For Windows operating system, go to < C:\Users\ [username] \AppData\Roaming\fofoPaint\LocalStore > or < %appdata%\fofoPaint\LocalStore > path to find the file. After deleting all these files and launching the app, the app initializes.
 
 - Alternatively, search for the name "repdata" in file search, go to that location and delete all files.
