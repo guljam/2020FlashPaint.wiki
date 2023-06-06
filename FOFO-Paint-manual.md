@@ -264,3 +264,8 @@ Right-click the canvas to release the selection.
 - Click Change high DPI setting, if the DPI override tab at the bottom of the new window is active, the UI of the FOFO PAINT app will maintain 1:1 scaling and If unchecked, it is slightly enlarged according to the magnification of the window size.
 
 - If the high DPI setting does not change, click "Change for all users" and click Change high DPI setting again to set it.
+
+# anually initialize the app
+- For Windows operating system, go to < C:\Users\<username>\AppData\Roaming\fofoPaint\LocalStore > or < %appdata%\fofoPaint\LocalStore > path to find the file. After deleting all these files and launching the app, the app initializes.
+
+- Alternatively, search for the name "repdata" in file search, go to that location and delete all files.
