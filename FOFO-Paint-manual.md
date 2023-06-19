@@ -74,10 +74,10 @@ Adjust pen shape, size, and pen smoothing
 ![layerfunc](https://user-images.githubusercontent.com/15816034/233364028-86793b20-593e-4902-a764-cc1fe170a49a.jpg)
 - This is a layer selection box. The left side arrow is the function of swap the image of layer 1 and layer 2.
 
-- Select an English word to select a layer. After selection, preview the image drawn on the selected layer.
+- Click the text to select a layer. Right-click to select and set only that layer to be visible. Left-click the button to cancel the setting to show single layer.
 
-- The check-box displays only the layers that you checked. The move image tool and the laso tool basically modify both layer 1 and layer 2.
-However, if other layer is not visible, only the visible layer will be modified.
+- When the box is checked, only the move image tool and the lasso tool are activated. These two tools modify the image on both layers 1 and 2.
+However, if the checkmark is on, only that layer can be edited.
 
 - The right side arrow is the function of merge the layers.
 
