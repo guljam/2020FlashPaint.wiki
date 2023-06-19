@@ -40,6 +40,7 @@ Paste image to refernce layer | `Ctrl+Shift+O` | Paste clipboard image to refere
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
 Select layer 1 | `1` or `9` | Select layer 2| `2` or `0`
+View only that layer| Hold down the select layer key and right-click on the canvas ||
 Erase | `D` or `J` | Lasso | `R` or `Y`
 Line | `Shift`         | Eye-droper |`C` or `M`
 Reference layer window | `T` | Fill pen | `Q` or `O` 
