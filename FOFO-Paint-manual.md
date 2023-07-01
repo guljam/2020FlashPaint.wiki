@@ -19,6 +19,8 @@ To use the fill-pen, select the tool and draw the area you want on the canvas. Y
 
 Quick side bar moves to the current mouse cursor. Right-click or click outside the sidebar to return to its original position.
 
+[Click here](#How-to-use-Lasso-tool) for instructions on how to use the lasso tool.
+
 The alphabet in parentheses is (right-handed shortcut, left-handed shortcut)
 
 # Shortcuts
