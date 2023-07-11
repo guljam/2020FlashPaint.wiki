@@ -137,10 +137,11 @@
 
 ![top10](https://user-images.githubusercontent.com/15816034/172030691-465cac10-e671-4484-847e-e35e3300c03e.png) 인터페이스의 색깔을 바꾸는 버튼입니다.
 
-![newwindow](https://user-images.githubusercontent.com/15816034/193263209-f46148ca-29fd-455f-80c6-29ef02db7948.png) 새창을 띄웁니다.
+![newwindow](https://user-images.githubusercontent.com/15816034/193263209-f46148ca-29fd-455f-80c6-29ef02db7948.png) 새 창을 띄웁니다.
 - 캔버스 이미지를 확인 할 수 있는 창입니다.
 - 새 창에 마우스 오른쪽 클릭 하면 창크기가 이미지에 맞춰 조정됩니다.
 - 새 창이 활성화 된 상태에서 esc키를 누르면 창이 닫힙니다.
+- 창 내부를 클릭+드래그 하면 창 위치를 이동 시킬 수 있습니다.
 
 ![top11](https://user-images.githubusercontent.com/15816034/172030693-09d0e2f3-2253-4edc-8075-08706e54c4ff.png) 프로그램 정보를 보여주는 버튼입니다.
 - 언어별로 설명서를 볼 수 있고, 앱을 초기화 하는 버튼이 있습니다.
