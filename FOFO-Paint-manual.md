@@ -216,6 +216,8 @@ Right-click the canvas to release the selection.
 
 ![lasso6](https://user-images.githubusercontent.com/15816034/174497392-b4bdc991-5f08-43fc-b9e2-61a11d1cb5d3.png) Rotate or zoom in or out of the selected area.
 
+![lassolayerswap](https://github.com/guljam/2020FlashPaint/assets/15816034/67a42e52-d1be-4734-8b8c-df7a649c06e6) Swaps the layer positions of the selected images. If you accidentally drew a line drawing on layer 2, you can use this function to move part of the image to layer 1. Cannot be used if one layer is invisible or checked.
+
 # Reference layer
 - The FOFO paint has one main layer for drawing, and the reference layer is located below the main layer.
 - It's literally a layer that you can only refer to and it's used to draw lines neatly.
