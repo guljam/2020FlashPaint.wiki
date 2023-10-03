@@ -95,11 +95,13 @@ Pen like air brush
 Adjust pen opacity
 
 # Color picker
-![color1](https://user-images.githubusercontent.com/15816034/172030609-b433637b-c24d-47db-ad8b-9d79de3906fd.png)
+![color1](https://github.com/guljam/2020FlashPaint/assets/15816034/f8c55682-4011-4e40-8b3c-ca64b17534f8)
 
 - Click the Paper icon and select a color to change the background color.
 - Click the Pen icon and select a color to change the pen color.
 - Click the small box at the bottom of the Pen icon to select the color before it changes.
+- Select the grid icon to select a transparent color. It has the same function as an eraser, but you can use a straight line pen or Fill-Pen like an eraser.
+- To cancel the transparent color selection, click on the "RGB 0,0,0" part or select a different color.
 
 ![color2](https://user-images.githubusercontent.com/15816034/172030561-f8d288ce-3e17-4fd4-a116-cd37ab3f44cb.png)
 
