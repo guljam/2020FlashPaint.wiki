@@ -93,11 +93,13 @@
 펜 투명도를 조절 합니다
 
 # 색 선택기
-![color1](https://user-images.githubusercontent.com/15816034/172030609-b433637b-c24d-47db-ad8b-9d79de3906fd.png)
+![color1](https://github.com/guljam/2020FlashPaint/assets/15816034/f8c55682-4011-4e40-8b3c-ca64b17534f8)
 
 - Paper 아이콘을 클릭한후 색을 선택하면 배경색이 바뀝니다.
 - Pen 아이콘을 클릭한후 색을 선택하면 펜 색깔이 바뀝니다.
 - Pen 아이콘 아랫쪽에 있는 작은 박스를 클릭하면 변경되기 전의 색이 선택됩니다.
+- 격자모양의 아이콘을 선택하면 투명색을 선택할 수 있습니다. 지우개와 기능과 동일하지만, 직선펜과 채우기 펜에서 사용 할 수 있습니다.
+- 투명색 선택을 취소 하려면 "RGB 0,0,0" 부분을 클릭하거나, 다른 색을 선택하면 취소됩니다.
 
 ![color2](https://user-images.githubusercontent.com/15816034/172030561-f8d288ce-3e17-4fd4-a116-cd37ab3f44cb.png)
 
