@@ -109,6 +109,13 @@ Adjust pen opacity
 - After selecting a color, you can register the color manually by right-click.
 - The color used by eye-dropper tool is not saved.
 
+![color2](https://github.com/guljam/2020FlashPaint/assets/15816034/2ba0bbd4-616c-46c2-a54e-67a3791b67de)
+
+- User palette saves up to 10 used colors.
+- After selecting a color, place the cursor on the palette and right-click to register the color manually.
+- You can move the color position by clicking + dragging the color. You can erase the registered color by dragging it outward.
+- Colors used with the eyedropper are not saved.
+
 # Top menu
 ## Draw mode
 ![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
