@@ -112,7 +112,7 @@ Adjust pen opacity
 ![color2](https://github.com/guljam/2020FlashPaint/assets/15816034/2ba0bbd4-616c-46c2-a54e-67a3791b67de)
 
 - User palette saves up to 10 used colors.
-- After selecting a color, place the cursor on the palette and right-click to register the color manually.
+- After selecting a color, you can manually register the color by right-clicking on the color picker box or user palette.
 - You can move the color position by clicking + dragging the color. You can erase the registered color by dragging it outward.
 - Colors used with the eyedropper are not saved.
 
