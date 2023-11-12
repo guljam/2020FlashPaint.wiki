@@ -102,6 +102,7 @@ Adjust pen opacity
 - Click the small box at the bottom of the Pen icon to select the color before it changes.
 - Select the grid icon to select a transparent color. It has the same function as the eraser, but you can also use the Line Tool or Fill-pen to erase colors like an eraser.
 - To cancel the transparent color selection, click on the "RGB 0,0,0" part or select a different color.
+- Click on "RGB 0,0,0" to manually enter R,G,B values. You can use the left and right arrow keys or the tab key to move to r, g, and b items, and the up and down arrow keys can increase or decrease the value by 1. To apply press Enter or right-click the mouse.
 
 ![color2](https://user-images.githubusercontent.com/15816034/172030561-f8d288ce-3e17-4fd4-a116-cd37ab3f44cb.png)
 
