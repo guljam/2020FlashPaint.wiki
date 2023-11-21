@@ -15,7 +15,8 @@ To move the canvas, click+drag the bright part of the toolbox. (Left+Right-click
 
 The zoom tool, rotation tool, and image movement tool do not move the canvas and use tool-specific functions. (Click and drag)
 
-To use the fill-pen, select the tool and draw the area you want on the canvas. You can draw polygons by simply clicking. Only three icons are enabled in the left (or right) tool menu of the window.Press the undo button to return the area you drew. Right-click to complete the fill pen.
+To use the fill-pen, select the tool and then draw the desired area on the canvas. You can draw a polygon with a simple click.
+When you right-click, three icons will appear. If you press the undo button, you can go back to the area you drew little by little. Place the cursor on the OK button and release the right-click to complete.
 
 Quick side bar moves to the current mouse cursor. Right-click or click outside the sidebar to return to its original position.
 
