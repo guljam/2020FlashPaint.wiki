@@ -288,3 +288,12 @@ Right-click the canvas to release the selection.
 - For Windows operating system, go to < C:\Users\ [username] \AppData\Roaming\fofoPaint\LocalStore > or < %appdata%\fofoPaint\LocalStore > path to find the file. After deleting all these files and launching the app, the app initializes.
 
 - Alternatively, search for the name "repdata" in file search, go to that location and delete all files.
+
+# About the replay read function
+- Replay files are similar to video tapes. There is no problem during simple playback, but when playing back a frame from the middle, processing time is required, like winding a video tape back and forth. The disadvantage is that as the recording time increases, the frame search speed becomes slower.
+
+- To compensate for this shortcoming, when a file is first loaded, the replay is played quickly from beginning to end and the intermediate states are saved to the hard disk.
+Then, even if you search the frame from the middle, you can search the frame at high speed because the state closest to the position is loaded and played from there.
+
+- When searching frames, intermediate states are further divided and temporarily stored in memory for faster navigation. For this reason, memory usage may temporarily increase when searching for replays or using the undo function.
+
