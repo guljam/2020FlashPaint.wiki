@@ -289,7 +289,7 @@ Right-click the canvas to release the selection.
 
 - Alternatively, search for the name "repdata" in file search, go to that location and delete all files.
 
-# About the replay read function
+# About the time to read the replay file
 - Replay files are similar to video tapes. There is no problem during simple playback, but when playing back a frame from the middle, processing time is required, like winding a video tape back and forth. The disadvantage is that as the recording time increases, the frame search speed becomes slower.
 
 - To compensate for this shortcoming, when a file is first loaded, the replay is played quickly from beginning to end and the intermediate states are saved to the hard disk.
