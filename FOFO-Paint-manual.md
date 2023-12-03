@@ -2,7 +2,7 @@
 Uncheck “Use Windows ink" function on Wacom driver's mapping tap.
 If you using non-wacom tablet. I'm not sure it is working correctly.
 
-Setting the "right mouse key" on the tablet pen button makes tool selection easier
+When using a tablet, "set the right mouse key" to the pen button. It is convenient to use the right mouse button for selecting tools and some functions.
 
 # Tool selection
 ![newtool2](https://user-images.githubusercontent.com/15816034/193027299-7c0a4c8b-76fc-4843-b01a-cf323483f8cc.png)
