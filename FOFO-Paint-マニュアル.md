@@ -208,6 +208,10 @@ Quick side-bar|`S`+`D` または `J`+`K`
 
 ![lassotrace](https://user-images.githubusercontent.com/15816034/193026133-b5f0cd8c-99da-4222-b698-afa908afbba1.png) 選択した領域の画像を参考レイヤーに移動させます。参考レイヤーに画像が描かれている場合は、その上に描かれます。
 
+![lassolayerswap](https://github.com/guljam/2020FlashPaint/assets/15816034/eb9edd50-6f24-4349-adde-4f185ebde616) 選択した領域のレイヤー位置を交換します。 誤って2番レイヤーに線画を描いた場合、この機能を利用して画像の一部を1番レイヤーに移動させることができます。でもほかのレイヤーが見えないか、チェックされている場合は使用できません。
+
+![lassolayermerge](https://github.com/guljam/2020FlashPaint/assets/15816034/fdeeaee1-9d0f-4a36-b533-6b278e92650b) 選択した領域のレイヤーを 2 番のレイヤーにまとめます。
+
 ![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) 選択された領域を左右反転します。
 
 ![lasso4](https://user-images.githubusercontent.com/15816034/174497389-a055bff9-92ca-49d5-8d6d-83720849a452.png) 選択された領域を1ピクセルずつ動きます。
