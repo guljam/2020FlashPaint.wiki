@@ -206,11 +206,7 @@ Quick side-bar|`S`+`D` または `J`+`K`
 - Lassoツールを選択して(または`R`,`Y`キーを押したまま）好きな領域を描くとメニューが表示されます。
 - メニューが表示された状態でキャンバス部分をクリック+ドラッグすると領域内の画像が動きます。
 
-![lasso1](https://user-images.githubusercontent.com/15816034/174497385-bba2dfe8-84d4-4e84-9f82-d8618fd4c924.png) クリックドラッグするとキャンバス全体を動かします。
-
 ![lassotrace](https://user-images.githubusercontent.com/15816034/193026133-b5f0cd8c-99da-4222-b698-afa908afbba1.png) 選択した領域の画像を参考レイヤーに移動させます。参考レイヤーに画像が描かれている場合は、その上に描かれます。
-
-![lasso2](https://user-images.githubusercontent.com/15816034/174497386-464e4c3a-53d4-4733-8943-b00e17bf02ac.png) クリックドラッグするとキャンバスを回転したり拡大/縮小します。
 
 ![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) 選択された領域を左右反転します。
 
