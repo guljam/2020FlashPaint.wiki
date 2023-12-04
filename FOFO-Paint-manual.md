@@ -219,15 +219,18 @@ Right-click the canvas to release the selection.
 
 ![lassotrace](https://user-images.githubusercontent.com/15816034/193026133-b5f0cd8c-99da-4222-b698-afa908afbba1.png) Tranfer the image of the selected area to the reference layer. If an image is already drawn on the reference layer, it continues to be drawn on it.
 
-![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) Flip horizontal the selected area
+![lassolayerswap](https://github.com/guljam/2020FlashPaint/assets/15816034/eb9edd50-6f24-4349-adde-4f185ebde616)
+Swaps the layer positions of the selected images. If you accidentally drew a line drawing on layer 2, you can use this function to move part of the image to layer 1. Cannot be used if one layer is invisible or checked.
+
+![lassolayermerge](https://github.com/guljam/2020FlashPaint/assets/15816034/fdeeaee1-9d0f-4a36-b533-6b278e92650b) Merge the layers of the selected area into layer 2.
+
+![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) Flip horizontal the selected area.
 
 ![lasso4](https://user-images.githubusercontent.com/15816034/174497389-a055bff9-92ca-49d5-8d6d-83720849a452.png) Move the selected area by 1 pixel.
 
 ![lasso5](https://user-images.githubusercontent.com/15816034/174497390-f101fb73-5c53-40d7-a7a3-83da82139763.png) Copies the selected area.
 
 ![lasso6](https://user-images.githubusercontent.com/15816034/174497392-b4bdc991-5f08-43fc-b9e2-61a11d1cb5d3.png) Rotate or zoom in or out of the selected area.
-
-![lassolayerswap](https://github.com/guljam/2020FlashPaint/assets/15816034/67a42e52-d1be-4734-8b8c-df7a649c06e6) Swaps the layer positions of the selected images. If you accidentally drew a line drawing on layer 2, you can use this function to move part of the image to layer 1. Cannot be used if one layer is invisible or checked.
 
 # Reference layer
 - The FOFO paint has one main layer for drawing, and the reference layer is located below the main layer.
