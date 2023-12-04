@@ -217,11 +217,7 @@ Right-click the canvas to release the selection.
 - select the Lasso tool button (or Press hold `R` `Y`) and draw the desired area on canvas. 
 - With the menu displayed, click + drag the canvas to move the image in the area.
 
-![lasso1](https://user-images.githubusercontent.com/15816034/174497385-bba2dfe8-84d4-4e84-9f82-d8618fd4c924.png) Click and drag to move the canvas.
-
 ![lassotrace](https://user-images.githubusercontent.com/15816034/193026133-b5f0cd8c-99da-4222-b698-afa908afbba1.png) Tranfer the image of the selected area to the reference layer. If an image is already drawn on the reference layer, it continues to be drawn on it.
-
-![lasso2](https://user-images.githubusercontent.com/15816034/174497386-464e4c3a-53d4-4733-8943-b00e17bf02ac.png) Click and drag to rotate or zoom in or out of the canvas.
 
 ![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) Flip horizontal the selected area
 
