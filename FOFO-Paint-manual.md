@@ -47,6 +47,7 @@ View only that layer| Hold down the select layer key and right-click on the canv
 Check layer 1 | `1` + `w` or `9` + `i`|check layer 2 | `2` + `w` or `0` + `i`
 Erase | `D` or `J` | Lasso | `R` or `Y`
 Line | `Shift`         | Eye-droper |`C` or `M`
+|||Select transparent color or cancel|`C`+`Space` or `M`+`Space`
 Reference layer window | `T` | Fill pen | `Q` or `O` 
 Adjust pen size | `F` `V` or `H` `N` | Adjust erase size |`D` + `F` `V` or `J`+`H` `N`
 Adjust pen opacity | `G` `B` | Adjust erase opacity |`D`+`G` `B` or `J`+`G` `B`
