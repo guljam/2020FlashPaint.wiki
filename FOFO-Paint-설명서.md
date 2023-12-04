@@ -207,6 +207,10 @@
 
 ![lassotrace](https://user-images.githubusercontent.com/15816034/193026133-b5f0cd8c-99da-4222-b698-afa908afbba1.png) 선택한 영역의 이미지를 참고 레이어로 이동 시킵니다. 참고 레이어에 이미지가 그려져 있을경우 그 위에 그려집니다.
 
+![lassolayerswap](https://github.com/guljam/2020FlashPaint/assets/15816034/f0329b00-d705-4921-a9f8-b924cb0a53ef) 선택된 영역의 레이어 위치를 교환합니다. 실수로 2번 레이어에 선화를 그렸을 때, 이 기능을 이용해서 이미지의 일부를 1번 레이어로 이동시킬 수 있습니다. 한쪽 레이어가 보이지 않거나, 체크되어있는 경우는 사용 할 수 없습니다.
+
+![lassolayermerge](https://github.com/guljam/2020FlashPaint/assets/15816034/2162ecf6-a511-446a-a9b0-f5d6f8bfb3a6) 선택된 영역의 레이어를 2번레리어로 합칩니다.
+
 ![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) 선택된 영역을 좌우 반전합니다.
 
 ![lasso4](https://user-images.githubusercontent.com/15816034/174497389-a055bff9-92ca-49d5-8d6d-83720849a452.png) 선택된 영역을 1픽셀씩 움직입니다.
@@ -214,8 +218,6 @@
 ![lasso5](https://user-images.githubusercontent.com/15816034/174497390-f101fb73-5c53-40d7-a7a3-83da82139763.png) 선택된 영역을 복사합니다.
 
 ![lasso6](https://user-images.githubusercontent.com/15816034/174497392-b4bdc991-5f08-43fc-b9e2-61a11d1cb5d3.png) 선택된 영역을 회전하거나 확대/축소 합니다.
-
-![lassolayerswap](https://github.com/guljam/2020FlashPaint/assets/15816034/67a42e52-d1be-4734-8b8c-df7a649c06e6) 선택된 이미지의 레이어 위치를 교환합니다. 실수로 2번 레이어에 선화를 그렸을 때, 이 기능을 이용해서 이미지의 일부를 1번 레이어로 이동시킬 수 있습니다. 한쪽 레이어가 보이지 않거나, 체크되어있는 경우는 사용 할 수 없습니다.
 
 
 
