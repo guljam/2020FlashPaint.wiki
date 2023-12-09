@@ -109,11 +109,12 @@ Adjust pen opacity
 - When changing RGB values manually, you can use the left and right arrow keys or the tab key to move through r g b items, and use the up and down arrow keys to increase or decrease the value by 1. W A S D, I J K L keys can be used in the same way instead of the arrow keys.
 - To complete your input, click somewhere else, or press Esc, Enter, or Space.
 
-![color2](https://user-images.githubusercontent.com/15816034/172030561-f8d288ce-3e17-4fd4-a116-cd37ab3f44cb.png)
+![image](https://github.com/guljam/2020FlashPaint/assets/15816034/6a4664c6-35a5-45a9-b129-08a988b65dd1)
 
-- Color History stores up to 10 used colors.
-- After selecting a color, you can register the color manually by right-click.
-- The color used by eye-dropper tool is not saved.
+- My Palette stores up to 20 colors.
+- After selecting a color, right-click on the My Palette box to manually register the color.
+- You can move the color position by clicking and dragging the color. You can erase the registered color by dragging it outward.
+- You can delete all colors in the palette by right-clicking the my palette button.
 
 ![color2](https://github.com/guljam/2020FlashPaint/assets/15816034/2ba0bbd4-616c-46c2-a54e-67a3791b67de)
 
@@ -196,9 +197,10 @@ You should be careful because the replay data operation also affects the picture
 - Not active if playback time is short.
 
 ## Capture mode
-When you turn on capture mode and click canvas with no area selected, the entire image is saved.
-Click and drag on the canvas to specify an area, and then click on the canvas to save the image only for the selected area.
-Right-click the canvas to release the selection.
+- Click on the canvas to save the image.
+- You can specify an area by clicking and dragging on the canvas.
+- You can move the area by clicking and dragging inside the canvas area, or adjust the size by clicking and dragging the orange button at the bottom right of the area.
+- To clear the selection area, right-click on the canvas.
 
 ![cap1](https://user-images.githubusercontent.com/15816034/172031636-159bcc58-899a-4615-b4f2-a90c0a95ffd2.png) Exit capture mode.
 
