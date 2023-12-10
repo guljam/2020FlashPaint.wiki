@@ -120,10 +120,12 @@ Adjust pen opacity
 
 ![color2](https://github.com/guljam/2020FlashPaint/assets/15816034/2ba0bbd4-616c-46c2-a54e-67a3791b67de)
 
-- User palette saves up to 10 used colors.
-- After selecting a color, you can manually register the color by right-clicking on the user palette.
-- You can move the color position by clicking + dragging the color. You can erase the registered color by dragging it outward.
-- Colors used with the eyedropper are not saved.
+- My Palette stores up to 100 colors.
+- By multiple-clicking the “my palette” button, the hidden palette area can be expanded or hidden.
+- After selecting a color, right-click on the My Palette box to manually register the color.
+- When registering a color, if the same color already exists at that location, the color is deleted. In other words, you can register or delete a color by multiple-clicking the right-click button.
+- You can move the color position by click + drag the color.
+- You can erase all colors in the palette by right-clicking the “my palette” button for 3 seconds.
 
 # Top menu
 ## Draw mode
