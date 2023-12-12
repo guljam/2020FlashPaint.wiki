@@ -116,7 +116,7 @@ Adjust pen opacity
 - After selecting a color, right-click on the My Palette box to manually register the color.
 - When registering a color, if the same color already exists, the color is deleted. In other words, you can register or delete a color by multiple-clicking the right-click button.
 - You can move the color position by clicking + dragging the color.
-- You can erase all colors in the palette by right-clicking the “my palette” button for 3 seconds.
+- You can erase all colors in the palette by right-clicking the “my palette” button for 2 seconds.
 
 ![color2](https://github.com/guljam/2020FlashPaint/assets/15816034/2ba0bbd4-616c-46c2-a54e-67a3791b67de)
 
