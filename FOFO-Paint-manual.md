@@ -146,7 +146,7 @@ Adjust pen opacity
 
  ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) If there is a copied image on the clipboard, this button is activated.
 
-- Also, It is activated even if image files and *.2020 files are copied to the clipboard.
+- It is also activated even if image files and *.2020 files are copied to the clipboard.
 - Press this button twice or press the shortcut 'Ctrl+V' twice to load the image.
 
 ![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) The button to create a new file. You can press the shortcut 'ESC' or 'Delete' twice.
