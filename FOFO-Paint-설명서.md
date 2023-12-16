@@ -183,7 +183,7 @@
 - 재생시간이 짧은 경우에는 활성화되지 않습니다.
 
 ## 캡쳐 모드
-![image](https://github.com/guljam/2020FlashPaint/assets/15816034/5b541f01-adcc-4cd0-989f-e5e40284aa4e)
+![image](https://github.com/guljam/2020FlashPaint/assets/15816034/c3b5ad3f-3422-49d0-af28-ca2f97d88f90)
 
 - 캔버스를 클릭하면 이미지를 저장 할 수 있습니다.
 - 캔버스에 클릭+드래그를 하여 영역지정을 할 수 있습니다.
