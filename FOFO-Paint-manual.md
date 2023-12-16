@@ -142,10 +142,10 @@ Adjust pen opacity
 - You can also drag and drop files to load image.
 - The maximum resolution supported by the program is 2000x2000. If the image exceeds this resolution, it will be forcibly resized.
 
- ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) If there is a copied image on the clipboard, this button is activated.
+ ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) If there is a copied image on the clipboard, this button is activated. 
 
 - It is also activated even if image files and *.2020 files are copied to the clipboard.
-- Press this button twice or press the shortcut 'Ctrl+V' twice to load the image.
+- Shortcut key is 'Ctrl+V'.
 
 ![top6](https://user-images.githubusercontent.com/15816034/172030687-d3b7111e-4fc6-4c18-b68c-14180fb7310f.png) The button to create a new file. You can press the shortcut 'ESC' or 'Delete' twice.
 - When a new file is created, the existing image and replay data will delet completely, so save the data before using it.
