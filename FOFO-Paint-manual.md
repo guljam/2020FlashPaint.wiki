@@ -179,7 +179,7 @@ Adjust pen opacity
 
 ![rep3-1](https://user-images.githubusercontent.com/15816034/181043728-64851b97-a830-4b4c-9919-1a7f167ff661.png) A button that delete the front/back part of the replay data.
 
-Move to the desired point in time on the frame navigation bar and press this button twice.
+Press this button for 2 seconds after moving to the desired point in the frame search bar.
 Use this button to leave only the replay data you want.
 You should be careful because the replay data operation also affects the picture you draw in draw mode.
 
