@@ -201,6 +201,8 @@ You should be careful because the replay data operation also affects the picture
 - Not active if playback time is short.
 
 ## Capture mode
+![image](https://github.com/guljam/2020FlashPaint/assets/15816034/c3b5ad3f-3422-49d0-af28-ca2f97d88f90)
+
 - Click on the canvas to save the image.
 - You can specify an area by clicking and dragging on the canvas.
 - You can move the area by clicking and dragging inside the canvas area, or adjust the size by clicking and dragging the orange button at the bottom right of the area.
