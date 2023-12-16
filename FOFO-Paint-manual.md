@@ -37,7 +37,6 @@ Draw / Replay mode | `F1` or `f7`||
 Capture mode | `Ctrl+C`
 Save file | `Ctrl+S` | Save file as | `Ctrl+Shift+S`
 Load file | `Ctrl+O` | Load file from clipboard | `Ctrl+V`
-Paste image to refernce layer | `Ctrl+Shift+O` | Paste clipboard image to reference layer | `Ctrl+Shift+V`
 
 ## Draw mode 
 Function | Shortcut | Function | Shortcut
@@ -142,7 +141,6 @@ Adjust pen opacity
 ![top4](https://user-images.githubusercontent.com/15816034/172030685-dee55e5d-1d52-42af-a28a-ca8b1d8ed5f8.png) This is the Load button. You can load *.2020 files and *.png, *.gif, *.jpg files.
 - You can also drag and drop files to load image.
 - The maximum resolution supported by the program is 2000x2000. If the image exceeds this resolution, it will be forcibly resized.
-- Right-click this button or press the shortcut 'Ctrl+Shift+O' to load the image into the reference layer.
 
  ![top5](https://user-images.githubusercontent.com/15816034/172030686-8f981783-6048-4de3-bb8d-23c1dd409d51.png) If there is a copied image on the clipboard, this button is activated.
 
