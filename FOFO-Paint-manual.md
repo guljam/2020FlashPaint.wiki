@@ -12,6 +12,7 @@ Place your cursor on the canvas and right-click to display the Tools menu.
 Move the cursor to the tool icon you want to select and release the right mouse button to select it.
 
 To move the canvas, click+drag the bright part of the toolbox. (Left+Right-click of the mouse)
+- If you use these three tools for 2 seconds, the background color of the canvas will change to transparent color. When coloring, you can easily check whether you have painted the same color as the background color.
 
 The zoom tool, rotation tool, and image movement tool do not move the canvas and use tool-specific functions. (Click and drag)
 
