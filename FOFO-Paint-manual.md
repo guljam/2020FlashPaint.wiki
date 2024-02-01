@@ -111,7 +111,7 @@ Adjust pen opacity
 
 ![image](https://github.com/guljam/2020FlashPaint/assets/15816034/6a4664c6-35a5-45a9-b129-08a988b65dd1)
 
-- My Palette stores up to 100 colors.
+- My Palette stores up to 90 colors.
 - By multiple-clicking the “my palette” button, the hidden palette area can be expanded or hidden.
 - After selecting a color, right-click on the My Palette box to manually register the color.
 - Each time you right-click, a new color is registered/deleted/the previous color is restored.
