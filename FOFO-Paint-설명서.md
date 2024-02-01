@@ -212,7 +212,7 @@
 ![lassolayerswap](https://github.com/guljam/2020FlashPaint/assets/15816034/eb9edd50-6f24-4349-adde-4f185ebde616)
  선택된 영역의 레이어 위치를 교환합니다. 실수로 2번 레이어에 선화를 그렸을 때, 이 기능을 이용해서 이미지의 일부를 1번 레이어로 이동시킬 수 있습니다. 한쪽 레이어가 보이지 않거나, 체크되어있는 경우는 사용 할 수 없습니다.
 
-![lassolayermerge](https://github.com/guljam/2020FlashPaint/assets/15816034/fdeeaee1-9d0f-4a36-b533-6b278e92650b) 선택된 영역의 레이어를 2번레리어로 합칩니다.
+![lassolayermerge](https://github.com/guljam/2020FlashPaint/assets/15816034/fdeeaee1-9d0f-4a36-b533-6b278e92650b) 선택된 영역의 레이어를 2번 레이어로 합칩니다.
 
 ![lasso3](https://user-images.githubusercontent.com/15816034/174497388-def91772-41ce-4e92-86b1-81eca1077fe4.png) 선택된 영역을 좌우 반전합니다.
 
