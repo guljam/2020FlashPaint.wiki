@@ -43,7 +43,7 @@ Load file | `Ctrl+O` | Load file from clipboard | `Ctrl+V`
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
 Select layer 1 | `1` or `9` | Select layer 2| `2` or `0`
-View only that layer| Hold down the select layer key and right-click on the canvas ||
+View only that layer ON/OFF| Press twice or more layer select shortcut ||
 Check layer 1 | `1` + `w` or `9` + `i`|check layer 2 | `2` + `w` or `0` + `i`
 Erase | `D` or `J` | Lasso | `R` or `Y`
 Line | `Shift`         | Eye-droper |`C` or `M`
@@ -80,7 +80,7 @@ Adjust pen shape, size, and pen smoothing
 ![layerfunc](https://user-images.githubusercontent.com/15816034/233364028-86793b20-593e-4902-a764-cc1fe170a49a.jpg)
 - This is a layer selection box. The left side arrow is the function of swap the image of layer 1 and layer 2.
 
-- Click the text to select a layer. Right-click to select and set only that layer to be visible. Left-click the button to cancel the setting to show single layer.
+- Click on the text to select the layer. Click twice or more to display or cancel that layer individually.
 
 - When the box is checked, only the move image tool and the lasso tool are activated. These two tools modify the image on both layers 1 and 2.
 However, if the checkmark is on, only that layer can be edited.
