@@ -114,7 +114,7 @@ Adjust pen opacity
 - My Palette stores up to 100 colors.
 - By multiple-clicking the “my palette” button, the hidden palette area can be expanded or hidden.
 - After selecting a color, right-click on the My Palette box to manually register the color.
-- When registering a color, if the same color already exists, the color is deleted. In other words, you can register or delete a color by multiple-clicking the right-click button.
+- Each time you right-click, a new color is registered/deleted/the previous color is restored.
 - You can move the color position by clicking + dragging the color.
 - You can erase all colors in the palette by right-clicking the “my palette” button for 2 seconds.
 
