@@ -105,7 +105,7 @@ Adjust pen opacity
 - Select the checked pattern to select a transparent color. It has the same function as the eraser, but you can also use the Line Tool or Fill-pen to erase colors like an eraser.
 - To cancel the transparent color, select a different color.
 - Click on the "RGB 0,0,0" part to manually enter RGB values.
-- You can switch the value between RGB and HSV whenever you right-click on the "RGB 0,0,0" area. There may be a value error of about 1 during the process of converting the value.
+- You can switch the value between RGB and HSV by clicking the "RGB" text in the "RGB 0,0,0" part. An error of about 1 value may occur during the process of switching values.
 - When changing RGB values manually, you can use the left and right arrow keys or the tab key to move through r g b items, and use the up and down arrow keys to increase or decrease the value by 1. W A S D, I J K L keys can be used in the same way instead of the arrow keys.
 - To complete your input, click somewhere else, or press Esc, Enter, or Space.
 
