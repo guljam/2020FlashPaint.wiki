@@ -208,7 +208,7 @@ Quick side-bar|`S`+`D` または `J`+`K`
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 背景色を透明にするボタンです。
 
-![capstamp](https://github.com/guljam/2020FlashPaint/assets/15816034/4505a99a-c1bc-4549-8dc4-a9887b928971) 画像にスタンプを追加します。 コメントを2行まで作成でき、保存された日付とアプリのバージョンも一緒に表示されます。
+![capstamp1](https://github.com/guljam/2020FlashPaint/assets/15816034/693f7d7e-371a-47de-97f8-f193857fb3e5) 画像にスタンプを追加します。 コメントを2行まで作成でき、保存された日付とアプリのバージョンも一緒に表示されます。
 
 # Lassoの使い方
 - Lassoツールを選択して(または`R`,`Y`キーを押したまま）好きな領域を描くとメニューが表示されます。
