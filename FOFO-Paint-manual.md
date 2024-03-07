@@ -198,6 +198,8 @@ You should be careful because the replay data operation also affects the picture
 
 ![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) this button that draw image by stroke unit. Right-click this button, or press and hold the 'Shift' key to draw by 1 frame.
 
+![reprepeat](https://github.com/guljam/2020FlashPaint/assets/15816034/71df26b1-f3be-48f7-8d9b-fa2cf6b68f1e) If this button is activated, the replay will repeat 10 seconds later when it ends.
+
 ![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) A bar that can control the replay speed.
 - Not active if playback time is short.
 
@@ -221,6 +223,8 @@ You should be careful because the replay data operation also affects the picture
 ![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) Flip image horizontal.
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) Transparent background ON/OFF.
+
+![capstamp](https://github.com/guljam/2020FlashPaint/assets/15816034/4505a99a-c1bc-4549-8dc4-a9887b928971) Add stamps to images. You can write a comment of up to two lines, and the saved date and app version are also displayed.
 
 # How to use Lasso tool 
 - select the Lasso tool button (or Press hold `R` `Y`) and draw the desired area on canvas. 
