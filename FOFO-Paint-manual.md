@@ -68,9 +68,9 @@ Delete front data|`F3`| Delete back data | `F4`
 ## Capture mode shortcuts
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-Exit capture mode|`ESC`|Save full image|`C` or `M`
+Save image|`Ctrl+S` or `Ctrl+K`|Copy image to clipbaord|`Ctrl+C` or `Ctrl+M`
 Rotate image|`S` or `K`|Flip image horizontal|`A` or `L`
-Background color ON/OFF|`D` or `J`
+Background color ON/OFF|`D` or `J`|Exit capture mode|`ESC`
 
 # Pen options
 
