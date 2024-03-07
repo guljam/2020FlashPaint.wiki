@@ -179,6 +179,8 @@
 
 ![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) 리플레이를 스트로크 단위로 이동하는 버튼입니다. 이 버튼을 오른쪽 클릭하거나, `Shift`키를 누른채로 클릭하면 1프레임 단위로 탐색할 수 있습니다.
 
+![reprepeat](https://github.com/guljam/2020FlashPaint/assets/15816034/71df26b1-f3be-48f7-8d9b-fa2cf6b68f1e) 이 버튼이 활성화 되어있으면 리플레이가 종료되었을때 10초 후에 다시 반복합니다.
+
 ![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) 리플레이 재생 속도를 조절 할 수 있는 막대 입니다.
 - 재생시간이 짧은 경우에는 활성화되지 않습니다.
 
@@ -202,6 +204,8 @@
 ![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) 이미지를 좌/우 반전하는 버튼입니다.
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
+
+![capstamp](https://github.com/guljam/2020FlashPaint/assets/15816034/4505a99a-c1bc-4549-8dc4-a9887b928971) 이미지에 스탬프를 추가합니다. 코멘트를 2줄까지 작성할 수 있고, 저장된 날짜와 앱의 버전도 같이 표시됩니다.
 
 # 라소툴 사용법
 - 라소툴 버튼을 선택 후(또는 `R`, `Y` 키를 누른채로) 영역을 그리면 메뉴가 나타납니다.
