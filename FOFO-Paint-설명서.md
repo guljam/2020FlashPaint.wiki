@@ -205,7 +205,7 @@
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 배경색을 투명하게 만드는 버튼입니다.
 
-![capstamp](https://github.com/guljam/2020FlashPaint/assets/15816034/4505a99a-c1bc-4549-8dc4-a9887b928971) 이미지에 스탬프를 추가합니다. 코멘트를 2줄까지 작성할 수 있고, 저장된 날짜와 앱의 버전도 같이 표시됩니다.
+![capstamp1](https://github.com/guljam/2020FlashPaint/assets/15816034/693f7d7e-371a-47de-97f8-f193857fb3e5) 이미지에 스탬프를 추가합니다. 코멘트를 2줄까지 작성할 수 있고, 저장된 날짜와 앱의 버전도 같이 표시됩니다.
 
 # 라소툴 사용법
 - 라소툴 버튼을 선택 후(또는 `R`, `Y` 키를 누른채로) 영역을 그리면 메뉴가 나타납니다.
