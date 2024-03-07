@@ -224,7 +224,7 @@ You should be careful because the replay data operation also affects the picture
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) Transparent background ON/OFF.
 
-![capstamp](https://github.com/guljam/2020FlashPaint/assets/15816034/4505a99a-c1bc-4549-8dc4-a9887b928971) Add stamps to images. You can write a comment of up to two lines, and the saved date and app version are also displayed.
+![capstamp1](https://github.com/guljam/2020FlashPaint/assets/15816034/693f7d7e-371a-47de-97f8-f193857fb3e5) Add stamps to images. You can write a comment of up to two lines, and the saved date and app version are also displayed.
 
 # How to use Lasso tool 
 - select the Lasso tool button (or Press hold `R` `Y`) and draw the desired area on canvas. 
