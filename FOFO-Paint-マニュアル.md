@@ -182,6 +182,8 @@ Quick side-bar|`S`+`D` または `J`+`K`
 
 ![rep7](https://user-images.githubusercontent.com/15816034/172031275-edcaa712-2755-40d6-b1fe-d06594a7ada0.png) リプレイをストローク単位に移動するボタンです。 このボタンを右クリックするか、`Shift`キーを押したままクリックすると、1フレーム単位で探索することができます。
 
+![reprepeat](https://github.com/guljam/2020FlashPaint/assets/15816034/71df26b1-f3be-48f7-8d9b-fa2cf6b68f1e) このボタンが有効になったら、リプレイが終了した時、１０秒後にまた再生します。
+
 ![rep0](https://user-images.githubusercontent.com/15816034/172031160-b73481cd-691d-4c1a-b74c-52a72e317ea5.png) リプレイ再生速度を調節
 - 再生時間が短い場合は活性化されません。
 
@@ -205,6 +207,8 @@ Quick side-bar|`S`+`D` または `J`+`K`
 ![cap4](https://user-images.githubusercontent.com/15816034/172031639-2c49e674-516c-4149-98f4-c1d61235c15e.png) 画像を左右反転するボタンです。
 
 ![cap5](https://user-images.githubusercontent.com/15816034/172031641-8f54a9b4-b811-4abb-bc5e-44b9dc314ff1.png) 背景色を透明にするボタンです。
+
+![capstamp](https://github.com/guljam/2020FlashPaint/assets/15816034/4505a99a-c1bc-4549-8dc4-a9887b928971) 画像にスタンプを追加します。 コメントを2行まで作成でき、保存された日付とアプリのバージョンも一緒に表示されます。
 
 # Lassoの使い方
 - Lassoツールを選択して(または`R`,`Y`キーを押したまま）好きな領域を描くとメニューが表示されます。
