@@ -116,7 +116,7 @@ Adjust pen opacity
 - After selecting a color, click on the My Palette box for about 1 second to manually register the color.
 - If you click on the same location for a long time, you can cycle through the new color - the transparent color - and the previous color.
 - You can move the color position by clicking + dragging the color.
-- Clicking the "my palette" button for 1 second will erase all colors in the palette.
+- Clicking the "my palette" button for 2 seconds will erase all colors in the palette.
 
 # Top menu
 ## Draw mode
