@@ -118,15 +118,6 @@ Adjust pen opacity
 - You can move the color position by clicking + dragging the color.
 - Clicking the "my palette" button for 1 second will erase all colors in the palette.
 
-![color2](https://github.com/guljam/2020FlashPaint/assets/15816034/2ba0bbd4-616c-46c2-a54e-67a3791b67de)
-
-- My Palette stores up to 100 colors.
-- By multiple-clicking the “my palette” button, the hidden palette area can be expanded or hidden.
-- After selecting a color, right-click on the My Palette box to manually register the color.
-- When registering a color, if the same color already exists at that location, the color is deleted. In other words, you can register or delete a color by multiple-clicking the right-click button.
-- You can move the color position by click + drag the color.
-- You can erase all colors in the palette by right-clicking the “my palette” button for 3 seconds.
-
 # Top menu
 ## Draw mode
 ![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
