@@ -108,7 +108,7 @@ Quick side-bar|`S`+`D` または `J`+`K`
 - 手動でRGB値を変更する時、矢印左右キーまたはtabキーでr g b項目移動でき、矢印上下キーで1ずつ値を増加、減少することができます。 矢印キーの代わりにW A S D、I J K Lキーも同じように使用できます。
 - 入力値を完了するには、別の場所をクリックするか、EscまたはEnterまたはSpaceキーを押します。
 
-![image](https://github.com/guljam/2020FlashPaint/assets/15816034/6a4664c6-35a5-45a9-b129-08a988b65dd1)
+![mypalette](https://github.com/guljam/2020FlashPaint/assets/15816034/6a4664c6-35a5-45a9-b129-08a988b65dd1)
 
 - マイパレットには最大90色が保存されます。
 - 「my palette」ボタンを複数クリックすることで、非表示パレット領域を見たり隠したりできます。
@@ -117,7 +117,7 @@ Quick side-bar|`S`+`D` または `J`+`K`
 - 色をクリック+ドラッグすることで色の位置を移動できます。
 - 「my palette」ボタンを２秒間長くクリックするとパレットのすべての色を消します。
 
-![image](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
+![numpad](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
 
 - "RGB 0,0,0" 部分をクリックすろと、テンキーが現れます。
 - ClipBoardにコピーされたHEX値を適用するボタンとOKLCHスライダーがあります。
