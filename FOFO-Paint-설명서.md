@@ -25,7 +25,7 @@
 
 
 # 단축키
-![keylayout3](https://user-images.githubusercontent.com/15816034/193725213-3673af60-1230-41e4-b3db-426dcc5f8954.png)
+![keylayout3](https://github.com/user-attachments/assets/724ea577-bdac-49ad-b8c6-0e72999be1f3)
 
 녹색 영역은 오른손잡이, 파란색 영역은 왼손잡이용 입니다. 기본적으로 키를 누르면 있으면 기능이 활성화되고, 떼면 꺼집니다.
 버튼에 커서를 두면 힌트가 나타납니다. 해당 힌트 단축키 설명을 참고하세요.
