@@ -111,7 +111,7 @@
 - 색을 클릭 + 드래그 하여 색 위치를 이동시킬 수 있습니다.
 - "my palette"버튼을 약 2초간 길게 클릭 하면 팔레트의 색상을 모두 지울 수 있습니다.
 
-![numpad](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
+![numpad](https://github.com/user-attachments/assets/133b1de9-3615-4084-a1aa-a34e60871ff8)
 
 - "RGB 0,0,0" 부분을 클릭하면 색을 수동으로 입력하면 숫자패드가 나옵니다.
 - 클립보드에 hex값을 적용하는 버튼과 OKLCH슬라이더가 있습니다.
