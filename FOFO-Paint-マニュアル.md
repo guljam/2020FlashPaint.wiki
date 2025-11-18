@@ -295,5 +295,5 @@ Quick side-bar|`S`+`D` または `J`+`K`
 - pcでアプリ選択ボタンをクリックした後、fofo paintインストールパス（C：¥Program Files（x86）¥fofoPaint）に移動し、fofopaint.exeをクリックします。
 - 基本アプリが正しく選択された場合*.2020拡張子ファイルのアイコンが縞柄のしっぽのポポちゃんに変更されます。
 - *.2020ファイルをダブルクリックして実行すると、fofo paintアプリが起動し、ドラッグ＆ドロップメニューが表示されます。
-- 既存に保存されていた画像を保存せずにロードするには「load file anyway」をクリックし、保存してロードするには「save then load file」を選択します。
+- 既存に保存されていた画像を保存せずにロードするには「load file」をクリックし、保存してロードするには「save and load file」を選択します。
 - transfer to reference layerは画像を参照レイヤーに転送するボタンです。
