@@ -120,8 +120,9 @@ Adjust pen opacity
 
 - Clicking on the "RGB 0,0,0" part will reveal a numeric keypad.
 - There is a button to apply the HEX value copied to the Clipboard and an OKLCH slider.
-- OKLCH is a color model that is familiar to humans. LCH stands for Lightness, Chroma, and Hue, and allows for more natural color changes than the HSV system.
-- The OKLCH slider built into the app only has basic numerical calculation functions. Depending on the values, you may see overshoots or color distortions, but this is normal.
+- OKLCH is a color model designed to align with human perception. LCH stands for Lightness, Chroma, and Hue, and it enables more natural color transitions compared to the HSV system.
+- The OKLCH slider built into the app provides only basic numerical control. Depending on the values used, you may notice oversaturation or hue distortion — this is expected behavior.
+
 
 # Top menu
 ## Draw mode
