@@ -102,7 +102,7 @@
 - 수동으로 RGB값을 변경할 때 화살표 좌우 키 또는 tab키로 r g b항목 이동 할 수 있으며, 화살표 위 아래키로 1씩 값을 증가, 감소 할 수 있습니다. 화살표키 대신 W A S D, I J K L키도 똑같이 사용 가능합니다.
 - 입력 값을 완료 하려면 다른 곳을 클릭하거나, Esc 또는 Enter 또는 Space키를 누르세요.
 
-![image](https://github.com/guljam/2020FlashPaint/assets/15816034/6a4664c6-35a5-45a9-b129-08a988b65dd1)
+![mypalette](https://github.com/guljam/2020FlashPaint/assets/15816034/6a4664c6-35a5-45a9-b129-08a988b65dd1)
 
 - 마이팔레트는 색을 90개까지 저장합니다.
 - "my palette" 버튼을 중복 클릭하면 숨겨진 팔레트 영역이 펼치거나 숨길 수 있습니다.
@@ -111,7 +111,7 @@
 - 색을 클릭 + 드래그 하여 색 위치를 이동시킬 수 있습니다.
 - "my palette"버튼을 약 2초간 길게 클릭 하면 팔레트의 색상을 모두 지울 수 있습니다.
 
-![image](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
+![numpad](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
 
 - "RGB 0,0,0" 부분을 클릭하면 색을 수동으로 입력하면 숫자패드가 나옵니다.
 - 클립보드에 hex값을 적용하는 버튼과 OKLCH슬라이더가 있습니다.
