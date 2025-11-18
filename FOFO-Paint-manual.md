@@ -107,7 +107,7 @@ Adjust pen opacity
 - When changing RGB values manually, you can use the left and right arrow keys or the tab key to move through r g b items, and use the up and down arrow keys to increase or decrease the value by 1. W A S D, I J K L keys can be used in the same way instead of the arrow keys.
 - To complete your input, click somewhere else, or press Esc, Enter, or Space.
 
-![image](https://github.com/guljam/2020FlashPaint/assets/15816034/6a4664c6-35a5-45a9-b129-08a988b65dd1)
+![mypalette](https://github.com/guljam/2020FlashPaint/assets/15816034/6a4664c6-35a5-45a9-b129-08a988b65dd1)
 
 - My Palette stores up to 90 colors.
 - By multiple-clicking the “my palette” button, the hidden palette area can be expanded or hidden.
@@ -116,7 +116,7 @@ Adjust pen opacity
 - You can move the color position by clicking + dragging the color.
 - Clicking the "my palette" button for 2 seconds will erase all colors in the palette.
 
-![image](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
+![numpad](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
 
 - Clicking on the "RGB 0,0,0" part will reveal a numeric keypad.
 - There is a button to apply the HEX value copied to the Clipboard and an OKLCH slider.
