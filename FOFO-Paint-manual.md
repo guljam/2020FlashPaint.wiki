@@ -29,6 +29,7 @@ The alphabet in parentheses is (right-handed shortcut, left-handed shortcut)
 ![keylayout3](https://user-images.githubusercontent.com/15816034/193725213-3673af60-1230-41e4-b3db-426dcc5f8954.png)
 
 The green area is right-handed, and the blue area is left-handed. By default, press the key to enable the feature and turn it off when you release it.
+Hints appear when you hover over a button. See the shortcut descriptions for those hints.
 
 ## Default shortcuts
 Function | Shortcut | Function | Shortcut
@@ -54,15 +55,13 @@ Zoom in/out canvas | `W` or `I` | Move canvas | `Space`
 Flip canvas horizontal| `A` or `L` | Rotate canvas | `S` or `K`
 Move canvas image | `E` or `Y`
 undo | `Z` or `.` | redo | `X` or `,`
-Quick Side-bar|`S`+`D` or `J`+`K`
+Quick Sidebar|`S`+`D` or `J`+`K` or `6`
 
 ## Replay mode shortcuts
 Function | Shortcut | Function | Shortcut
 :-- | :-- | :-- | :--
-Playback Start/Stop | `Enter` or `Space` | Playback Speed Control | `↑` `↓` or `F` `V` or `H` `N`
-Jump frame by stroke units | `←` `→` or `Z` `X` or `.` `,`| Jump 1 frame | Press `Shift` while pressing the item key on the left
-New file with current image|`F2`|
-Delete front data|`F3`| Delete back data | `F4`
+Playback Start/Stop | `Enter` or `Space` or Right-click on the canvas| Adjust playback Speed| `↑` `↓` or `F` `V` or `H` `N`
+Jump frame by stroke units | `←` `→` or `Z` `X` or `.` `,`| Jump 1 frame | Press the item key on the left while pressing `shift`
 
 ## Capture mode shortcuts
 Function | Shortcut | Function | Shortcut
@@ -116,6 +115,13 @@ Adjust pen opacity
 - If you click on the same location for a long time, you can cycle through the new color - the transparent color - and the previous color.
 - You can move the color position by clicking + dragging the color.
 - Clicking the "my palette" button for 2 seconds will erase all colors in the palette.
+
+![image](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
+
+- Clicking on the "RGB 0,0,0" part will reveal a numeric keypad.
+- There is a button to apply the HEX value copied to the Clipboard and an OKLCH slider.
+- OKLCH is a color model that is familiar to humans. LCH stands for Lightness, Chroma, and Hue, and allows for more natural color changes than the HSV system.
+- The OKLCH slider built into the app only has basic numerical calculation functions. Depending on the values, you may see overshoots or color distortions, but this is normal.
 
 # Top menu
 ## Draw mode
