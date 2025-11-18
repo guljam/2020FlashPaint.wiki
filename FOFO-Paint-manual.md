@@ -116,7 +116,7 @@ Adjust pen opacity
 - You can move the color position by clicking + dragging the color.
 - Clicking the "my palette" button for 2 seconds will erase all colors in the palette.
 
-![numpad](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
+![numpad](https://github.com/user-attachments/assets/133b1de9-3615-4084-a1aa-a34e60871ff8)
 
 - Clicking on the "RGB 0,0,0" part will reveal a numeric keypad.
 - There is a button to apply the HEX value copied to the Clipboard and an OKLCH slider.
