@@ -117,7 +117,7 @@ Quick side-bar|`S`+`D` または `J`+`K`
 - 色をクリック+ドラッグすることで色の位置を移動できます。
 - 「my palette」ボタンを２秒間長くクリックするとパレットのすべての色を消します。
 
-![numpad](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
+![numpad](https://github.com/user-attachments/assets/133b1de9-3615-4084-a1aa-a34e60871ff8)
 
 - "RGB 0,0,0" 部分をクリックすると、テンキーが現れます。
 - ClipBoardにコピーされたHEX値を適用するボタンとOKLCHスライダーがあります。
