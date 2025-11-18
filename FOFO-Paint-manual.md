@@ -305,5 +305,5 @@ Swaps the layer positions of the selected images. If you accidentally drew a lin
 - Click the app selection button on your PC, then go to the fofo paint installation path (C:\Program Files (x86)\fofoPaint) and click fofopaint.exe.
 - If the default app is selected correctly, the icon of the *.2020 extension file will change to a FOFO.
 - When you double-click the *.2020 file to run it, the fofo paint app will run and a drag & drop menu will appear.
-- To load a previously saved picture without saving it, click “load file anyway”, or to save and load it, select “save then load file”.
+- To load a previously saved picture without saving it, click “load file”, or to save and load it, select “save and load file”.
 - "Transfer to reference layer" is a button to transfer the image to the reference layer.
