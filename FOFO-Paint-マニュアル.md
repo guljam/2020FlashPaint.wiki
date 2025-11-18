@@ -117,6 +117,13 @@ Quick side-bar|`S`+`D` または `J`+`K`
 - 色をクリック+ドラッグすることで色の位置を移動できます。
 - 「my palette」ボタンを２秒間長くクリックするとパレットのすべての色を消します。
 
+![image](https://github.com/user-attachments/assets/81524733-4033-44b5-9fd0-f9ade8b0ca2b)
+
+- "RGB 0,0,0" 部分をクリックすろと、テンキーが現れます。
+- ClipBoardにコピーされたHEX値を適用するボタンとOKLCHスライダーがあります。
+- OKLCHは人間に親しいカラーモデルで LCHはLightness（明るさ） Chroma（再度） Hue（色調）の略で, 色を変更する時、HSVシステムより自然な色変更ができます。
+- アプリに搭載された OKLCHからースライダーは基本的な数値計算機能だけで、数値によって過再度や色味の歪みが見えることがありますが正常な動作です。
+
 # 上段のメニュー
 ## お絵描きモード
 ![top1](https://user-images.githubusercontent.com/15816034/172030682-9760978c-5b9d-4900-8059-fb250bb2143c.png)
