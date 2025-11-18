@@ -26,7 +26,7 @@ The alphabet in parentheses is (right-handed shortcut, left-handed shortcut)
 
 # Shortcuts
 
-![keylayout3](https://user-images.githubusercontent.com/15816034/193725213-3673af60-1230-41e4-b3db-426dcc5f8954.png)
+![keylayout3](https://github.com/user-attachments/assets/724ea577-bdac-49ad-b8c6-0e72999be1f3)
 
 The green area is right-handed, and the blue area is left-handed. By default, press the key to enable the feature and turn it off when you release it.
 Hints appear when you hover over a button. See the shortcut descriptions for those hints.
