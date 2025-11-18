@@ -293,5 +293,5 @@
 - pc에서 앱 선택 버튼을 클릭 후 fofo paint 설치경로(C:\Program Files (x86)\fofoPaint)로 이동하여 fofopaint.exe를 클릭합니다.
 - 기본 앱이 제대로 선택 되었다면 *.2020확장자 파일의 아이콘이 얼룩꼬리 포포로 변경됩니다.
 - *.2020파일을 더블클릭하여 실행하면 fofo paint앱이 실행되면서 드래그 & 드롭 메뉴가 나타납니다.
-- 기존에 저장되어있던 그림을 저장하지 않고 로드하려면 "load file anyway"를 클릭, 저장하고 로드하려면 "save then load file"을 선택합니다.
+- 기존에 저장되어있던 그림을 저장하지 않고 로드하려면 "load file"를 클릭, 저장하고 로드하려면 "save and load file"을 선택합니다.
 - "transfer to reference layer"는 로드 되는 이미지를 참고레이어로 전송하는 버튼입니다.
